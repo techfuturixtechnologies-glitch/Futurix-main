@@ -3,9 +3,10 @@ import React from 'react';
 import './index.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import Home from './sections/Home';
 import About from './sections/About';
 import Services from './sections/Services';
-import Home from './sections/Home';
+import Teams from './sections/Teams';
 
 function App() {
   return (
@@ -15,7 +16,8 @@ function App() {
         <Home />
         <About />
         <Services />
-        {/* Other sections will be added here */}
+        <Teams />
+        {/* Contact section will be added later */}
       </main>
       <Footer />
     </div>

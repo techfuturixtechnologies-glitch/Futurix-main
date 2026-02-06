@@ -1,0 +1,205 @@
+// src/sections/Teams.jsx
+import React from 'react';
+import '../index.css';
+
+const Teams = () => {
+  const founders = [
+    {
+      name: "Mr. Sachin Pandey",
+      role: "Founder & Technology Lead",
+      image: "/images/team/SachinPandey.jpeg",
+      alt: "Sachin Pandey - Founder",
+      description: "Mr. Sachin Pandey brings over 18 years of comprehensive experience in the IT industry, with strong expertise across technology, cybersecurity, and education.",
+      details: [
+        "Holds a B.Sc. in Physics and an MCA",
+        "Globally recognized certifications including Certified Ethical Hacker (CEH) and Certified Hacker Forensic Investigator (CHFI)",
+        "Served as an IT Faculty at Bombay Teacher Training College",
+        "Worked as a Tourist Information Officer with the Ministry of Tourism, Government of India",
+        "Strong foundation in cybersecurity, infrastructure, and enterprise IT solutions",
+        "Focus on reliability, innovation, and long-term client partnerships"
+      ]
+    },
+    {
+      name: "Mr. Kunal Jain",
+      role: "Founder & Technology Lead",
+      image: "/images/team/KunalJain.jpeg",
+      alt: "Kunal Jain - Founder",
+      description: "Kunal Jain is a visionary entrepreneur with nearly two decades of experience spanning the retail and technology sectors.",
+      details: [
+        "Began professional journey in 2006 within the retail industry",
+        "Developed strong foundation in operations, vendor management, and customer-centric business practices",
+        "Transitioned into technology domain in 2016",
+        "Established strategic partnership with Brainframe Technologies",
+        "Built strong collaborations with government bodies and key market vendors",
+        "Successfully delivering trusted IT and technology solutions across India",
+        "Driven by strategic foresight, execution excellence, and deep understanding of business needs"
+      ]
+    }
+  ];
+
+  const teamMembers = [
+    {
+      name: "Neha Jamadar",
+      role: "Business Development Manager",
+      image: "/images/team/NehaJamadar.jpeg",
+      alt: "Neha Jamadar - Business Development Manager",
+      description: "Neha Jamadar is an accomplished Business Development Manager with over 17 years of experience in managing and nurturing corporate client relationships across diverse industries.",
+      expertise: [
+        "Strong consultative approach to business development",
+        "Focus on understanding client requirements and aligning solutions with business objectives",
+        "Deep expertise in handling enterprise and corporate accounts",
+        "Key role in driving strategic growth initiatives",
+        "Ensuring client satisfaction and building long-term partnerships"
+      ],
+      quote: "By understanding client challenges, we recommend the right-fit solutions that drive growth, efficiency, and measurable business impact."
+    },
+    {
+      name: "Sagar Kalpund",
+      role: "IT Manager",
+      image: "/images/team/SagarKalpund.jpeg",
+      alt: "Sagar Kalpund - IT Manager",
+      description: "Sagar Kalpund is an experienced IT Manager with a strong track record of delivering reliable, secure, and high-performance technology services to clients across diverse business environments.",
+      expertise: [
+        "Client-first approach to IT operations",
+        "Proactive issue resolution and consistent service excellence",
+        "Expertise in infrastructure management and system optimization",
+        "Security implementation and end-to-end service delivery",
+        "Operational precision and commitment to quality"
+      ],
+      quote: "Our focus is on delivering robust, secure, and scalable technology solutions that integrate seamlessly with business operations."
+    }
+  ];
+
+  // Function to handle image loading errors (for placeholder)
+ 
+
+  return (
+    <section id="teams" className="teams-section">
+      <div className="container">
+        {/* Section Header */}
+        <div className="section-header">
+          <h2>Meet Our Founders & Team</h2>
+          <p className="section-subtitle">
+            At Futurix Technologies, our success is driven by experienced leadership and a dedicated team 
+            committed to delivering secure, scalable, and future-ready technology solutions.
+          </p>
+        </div>
+
+        {/* Founders Section */}
+        <div className="founders-section">
+          <h3 className="section-title">Our Founders</h3>
+          <div className="founders-grid">
+            {founders.map((founder, index) => (
+              <div key={index} className="founder-card display-flex">
+                <div className="founder-image-container ">
+                  <img 
+                    src={founder.image} 
+                    alt={founder.alt}
+                    className="founder-image"
+                  />
+                  <div className="founder-badge">Founder</div>
+                </div>
+                <div className="founder-info">
+                  <h4>{founder.name}</h4>
+                  <p className="founder-role">{founder.role} – Futurix Technologies</p>
+                  <p className="founder-description">{founder.description}</p>
+                  <ul className="founder-details">
+                    {founder.details.map((detail, idx) => (
+                      <li key={idx}>{detail}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Team Introduction */}
+        <div className="team-intro">
+          <h3 className="section-title">Our Team</h3>
+          <p>
+            Our team consists of skilled professionals specializing in IT infrastructure, networking, 
+            cybersecurity, cloud solutions, application development, and managed IT services. Each team 
+            member is aligned with our customer-first approach, ensuring consistent quality, timely 
+            execution, and dependable support across all engagements.
+          </p>
+          <p>
+            We work collaboratively to design and deliver technology solutions that align with our 
+            clients' business objectives and growth strategies.
+          </p>
+        </div>
+
+        {/* Team Members Grid */}
+        <div className="team-members-grid">
+          {teamMembers.map((member, index) => (
+            <div key={index} className="team-member-card">
+              <div className="team-member-header">
+                <div className="team-member-image-container">
+                  <img 
+                    src={member.image} 
+                    alt={member.alt}
+                    className="team-member-image"
+                  />
+                </div>
+                <div className="team-member-titles">
+                  <h4>{member.name}</h4>
+                  <p className="team-member-role">{member.role}</p>
+                </div>
+              </div>
+              
+              <div className="team-member-content">
+                <p className="team-member-description">{member.description}</p>
+                
+                <div className="team-member-expertise">
+                  <h5>Expertise & Responsibilities</h5>
+                  <ul>
+                    {member.expertise.map((item, idx) => (
+                      <li key={idx}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+
+                {member.quote && (
+                  <div className="team-member-quote">
+                    <blockquote>
+                      "{member.quote}"
+                    </blockquote>
+                  </div>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Team Values */}
+        <div className="team-values">
+          <h3>Our Team Philosophy</h3>
+          <div className="values-grid">
+            <div className="value-item">
+              <div className="value-icon">👥</div>
+              <h4>Customer-First Approach</h4>
+              <p>Every decision is made with our clients' best interests in mind.</p>
+            </div>
+            <div className="value-item">
+              <div className="value-icon">💡</div>
+              <h4>Expert Collaboration</h4>
+              <p>Cross-functional teamwork to deliver comprehensive solutions.</p>
+            </div>
+            <div className="value-item">
+              <div className="value-icon">⚡</div>
+              <h4>Proactive Support</h4>
+              <p>Anticipating needs and resolving issues before they impact operations.</p>
+            </div>
+            <div className="value-item">
+              <div className="value-icon">🎯</div>
+              <h4>Result-Oriented</h4>
+              <p>Focusing on measurable outcomes and business impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Teams;

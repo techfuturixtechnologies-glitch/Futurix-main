@@ -37,6 +37,7 @@ const Footer = () => {
                             <li><button onClick={() => document.getElementById('home').scrollIntoView({ behavior: 'smooth' })}>Home</button></li>
                             <li><button onClick={() => document.getElementById('about').scrollIntoView({ behavior: 'smooth' })}>About</button></li>
                             <li><button onClick={() => document.getElementById('services').scrollIntoView({ behavior: 'smooth' })}>Services</button></li>
+                            <li><button onClick={() => document.getElementById('teams').scrollIntoView({ behavior: 'smooth' })}>Team</button></li>
                         </ul>
                     </div>
                 </div>

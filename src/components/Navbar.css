@@ -1,9 +1,59 @@
-/* src/components/Navbar.css */
-.navbar {
-  background: #1a365d;
-  color: white;
+/* =========================
+   TOP SOCIAL STRIP
+========================= */
+.top-strip {
+  background-color: #4b3a2f;
+  color: #ffffff;
+  height: 36px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
   position: fixed;
   top: 0;
+  width: 100%;
+  z-index: 1100;
+}
+
+.top-strip-left,
+.top-strip-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.top-strip-left svg {
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.top-strip-left svg:hover {
+  opacity: 0.7;
+}
+
+.lang-btn {
+  background: #ffffff;
+  color: #000;
+  border: none;
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.welcome-text {
+  font-size: 12px;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: #ffffff;
+  position: fixed;
+  top: 36px; /* BELOW TOP STRIP */
   width: 100%;
   z-index: 1000;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
@@ -12,25 +62,49 @@
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 1rem 2rem;
+  padding: 0.5rem 1rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+/* LOGO */
 .nav-logo {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  font-size: 1.5rem;
-  font-weight: bold;
+  gap: 0.6rem;
+  background-color: #fff;
+  padding: 5px;
 }
 
 .logo {
-  height: 40px;
-  width: 40px;
+  border-radius: 10%;
+  height: 45px;
+  width: 55px;
 }
 
+/* LOGO TEXT */
+.logo-text {
+  font-family: 'Poppins', 'Montserrat', Arial, sans-serif;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.futurix {
+  color: #e53935;
+  font-size: 18px;
+}
+
+.technologies {
+  color: #2b2b2b;
+  font-size: 18px;
+}
+
+/* MENU */
 .nav-menu {
   display: flex;
   gap: 2rem;
@@ -40,7 +114,7 @@
 .nav-menu li button {
   background: none;
   border: none;
-  color: white;
+  color: #000;
   font-size: 1rem;
   cursor: pointer;
   padding: 0.5rem 1rem;
@@ -49,40 +123,53 @@
 }
 
 .nav-menu li button:hover {
-  background-color: #2d3748;
+  background-color: #f2f2f2;
 }
 
+/* HAMBURGER */
 .menu-toggle {
   display: none;
   background: none;
   border: none;
-  color: white;
+  color: #000;
   font-size: 1.5rem;
   cursor: pointer;
 }
 
+
+/* =========================
+   RESPONSIVE
+========================= */
 @media (max-width: 768px) {
+  .top-strip {
+    display: none;
+  }
+
+  .navbar {
+    top: 0;
+  }
+
   .menu-toggle {
     display: block;
   }
-  
+
   .nav-menu {
     position: fixed;
     top: 70px;
     left: -100%;
     flex-direction: column;
-    background-color: #1a365d;
+    background-color: #ffffff;
     width: 100%;
     text-align: center;
     transition: 0.3s;
     box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
     padding: 2rem 0;
   }
-  
+
   .nav-menu.active {
     left: 0;
   }
-  
+
   .nav-menu li {
     margin: 1rem 0;
   }
