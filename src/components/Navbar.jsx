@@ -51,7 +51,7 @@ const Navbar = () => {
         <div className="nav-container">
           <div className="nav-logo">
             <img
-              src="/src/assets/futurix-logo.png"
+              src="/images/futurix-logo.png"
               alt="Futurix Technologies Logo"
               className="logo"
             />
