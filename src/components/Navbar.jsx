@@ -1,5 +1,5 @@
 // src/components/Navbar.jsx
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import './Navbar.css';
 import {
   FaEnvelope,
@@ -10,11 +10,34 @@ import {
   FaXTwitter,
   FaLocationDot
 } from 'react-icons/fa6';
-import { BsMapFill, BsMarkdown } from 'react-icons/bs';
-import { BiSolidLocationPlus } from 'react-icons/bi';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const navMenuRef = useRef(null);
+
+  // Close menu when clicking outside
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (navMenuRef.current && !navMenuRef.current.contains(event.target)) {
+        setIsMenuOpen(false);
+      }
+    };
+
+    // Close menu on escape key
+    const handleEscapeKey = (event) => {
+      if (event.key === 'Escape') {
+        setIsMenuOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleEscapeKey);
+
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleEscapeKey);
+    };
+  }, []);
 
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
@@ -24,24 +47,27 @@ const Navbar = () => {
     setIsMenuOpen(false);
   };
 
+  // Toggle menu function
+  const toggleMenu = () => {
+    setIsMenuOpen(prev => !prev);
+  };
+
   return (
     <>
       {/* 🔹 TOP SOCIAL STRIP */}
       <div className="top-strip">
         <div className="top-strip-left">
           <FaLocationDot />
-          {/* <FaPhoneAlt /> */}
           <FaEnvelope />
           <FaFacebookF />
           <FaLinkedinIn />
           <FaInstagram />
           <FaWhatsapp />
-          {/* <FaSnapchatGhost /> */}
           <FaXTwitter />
         </div>
 
         <div className="top-strip-right">
-          <span className="welcome-text ">Welcome to Futurix</span>
+          <span className="welcome-text">Welcome to Futurix</span>
           <button className="lang-btn">Call Now</button>
         </div>
       </div>
@@ -63,19 +89,25 @@ const Navbar = () => {
 
           <button
             className="menu-toggle"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            onClick={toggleMenu}
             aria-label="Toggle menu"
+            aria-expanded={isMenuOpen}
           >
-            ☰
+            {isMenuOpen ? '✕' : '☰'}
           </button>
 
-          <ul className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
+          <ul 
+            ref={navMenuRef}
+            className={`nav-menu ${isMenuOpen ? 'active' : ''}`}
+          >
             <li><button onClick={() => scrollToSection('home')}>Home</button></li>
             <li><button onClick={() => scrollToSection('about')}>About</button></li>
             <li><button onClick={() => scrollToSection('services')}>Services</button></li>
             <li><button onClick={() => scrollToSection('teams')}>Team</button></li>
             <li><button onClick={() => scrollToSection('contact')}>Contact</button></li>
           </ul>
+
+          
         </div>
       </nav>
     </>

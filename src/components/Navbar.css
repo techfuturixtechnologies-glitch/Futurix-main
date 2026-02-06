@@ -2,7 +2,7 @@
    TOP SOCIAL STRIP
 ========================= */
 .top-strip {
-  background-color: rgb(0, 62, 116); 
+  background-color: rgb(0, 62, 116);
   ;
   color: #ffffff;
   height: 36px;
@@ -129,16 +129,112 @@
   background-color: #f2f2f2;
 }
 
-/* HAMBURGER */
+/* Add/update these styles in your existing Navbar.css */
+
+/* Ensure menu toggle is visible on mobile */
 .menu-toggle {
   display: none;
   background: none;
   border: none;
-  color: #000;
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   cursor: pointer;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  z-index: 1001;
 }
 
+/* Mobile styles */
+@media (max-width: 768px) {
+
+  /* Show hamburger button */
+  .menu-toggle {
+    display: block;
+    color: #000;
+  }
+
+  /* Hide regular menu */
+  .nav-menu {
+    color: #fff;
+    display: none;
+  }
+
+  /* Show mobile menu when active */
+  .nav-menu.active {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 120px;
+    height: calc(100vh - 120px);
+    background: #1a1a1a;
+    color: #fff;
+    padding: 20px;
+    z-index: 1000;
+    animation: slideIn 0.3s ease-out;
+    right: 0;
+    width: 100%;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .nav-menu li button {
+    color: #fff;
+  }
+
+
+  .nav-menu button {
+    width: 100%;
+    text-align: left;
+    padding: 15px 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .nav-menu button:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Alternative if above doesn't work - simpler approach */
+@media (max-width: 768px) {
+  .menu-toggle {
+    color: #000;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  .nav-menu {
+    position: absolute;
+    color: #fff;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #1a1a1a;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+}
 
 /* =========================
    RESPONSIVE
@@ -154,6 +250,7 @@
 
   .menu-toggle {
     display: block;
+    color: #000 !important;
   }
 
   .nav-menu {
@@ -162,6 +259,7 @@
     left: -100%;
     flex-direction: column;
     background-color: #ffffff;
+    color: #fff;
     width: 100%;
     text-align: center;
     transition: 0.3s;
