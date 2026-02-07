@@ -3,14 +3,14 @@ import React, { useState, useEffect } from 'react';
 import '../index.css';
 
 // Import your images - adjust paths according to your actual image locations
-import image1 from '/images/slides/slide0.jpg';
-import image2 from '/images/slides/slide2.jpg';
-import image3 from '/images/slides/slide3.jpg';
-import image4 from '/images/slides/slide4.jpg';
-import image5 from '/images/slides/slide5.jpg';
-import image6 from '/images/slides/slide6.jpg';
-import image7 from '/images/slides/slide7.jpg';
-import image8 from '/images/slides/slide8.jpg';
+
+import image1 from '/images/slides/slide2.jpg';
+import image2 from '/images/slides/slide3.jpg';
+import image3 from '/images/slides/slide4.jpg';
+import image4 from '/images/slides/slide5.jpg';
+import image5 from '/images/slides/slide6.jpg';
+import image6 from '/images/slides/slide7.jpg';
+import image7 from '/images/slides/slide8.jpg';
 
 // If images are in public folder, use these paths instead:
 // const image1 = '/images/slide1.jpg';
@@ -27,8 +27,7 @@ const Home = () => {
         image4,
         image5,
         image6,
-        image7,
-        image8,
+        image7
     ];
 
     // Auto-play carousel
