@@ -10,10 +10,28 @@ import {
   FaXTwitter,
   FaLocationDot
 } from 'react-icons/fa6';
+import {  useNavigate } from 'react-router-dom';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const navMenuRef = useRef(null);
+  const navigate = useNavigate();
+
+
+  const handleNavigationWithScroll = (sectionId) => {
+    // Close mobile menu if open
+    if (isMenuOpen) {
+      setIsMenuOpen(false);
+    }
+
+    if (location.pathname === '/') {
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    } else {
+      // On other pages, navigate to home with scroll target in state
+      navigate('/', { state: { scrollTo: sectionId } });
+    }
+  };
 
   // Close menu when clicking outside
   useEffect(() => {
@@ -96,18 +114,20 @@ const Navbar = () => {
             {isMenuOpen ? '✕' : '☰'}
           </button>
 
-          <ul 
+          <ul
             ref={navMenuRef}
             className={`nav-menu ${isMenuOpen ? 'active' : ''}`}
           >
-            <li><button onClick={() => scrollToSection('home')}>Home</button></li>
-            <li><button onClick={() => scrollToSection('about')}>About</button></li>
-            <li><button onClick={() => scrollToSection('services')}>Services</button></li>
-            <li><button onClick={() => scrollToSection('teams')}>Team</button></li>
-            <li><button onClick={() => scrollToSection('contact')}>Contact</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('home')}>Home</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('about')}>About</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('services')}>Services</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('teams')}>Team</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('contact')}>Contact</button></li>
+            {/* Add Careers button if you want it too */}
+            <li><button onClick={() => navigate('/careers')}>Careers</button></li>
           </ul>
 
-          
+
         </div>
       </nav>
     </>

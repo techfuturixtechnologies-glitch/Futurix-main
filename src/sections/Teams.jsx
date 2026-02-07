@@ -71,7 +71,7 @@ const Teams = () => {
   ];
 
   // Function to handle image loading errors (for placeholder)
- 
+
 
   return (
     <section id="teams" className="teams-section">
@@ -80,20 +80,25 @@ const Teams = () => {
         <div className="section-header">
           <h2>Meet Our Founders & Team</h2>
           <p className="section-subtitle">
-            At Futurix Technologies, our success is driven by experienced leadership and a dedicated team 
+            At Futurix Technologies, our success is driven by experienced leadership and a dedicated team
             committed to delivering secure, scalable, and future-ready technology solutions.
           </p>
         </div>
 
-        {/* Founders Section */}
         <div className="founders-section">
-          <h3 className="section-title">Our Founders</h3>
+          {/* Founders Section */}
+
           <div className="founders-grid">
+            <div className="team-intro">
+              <h3 className="section-title" style={{ display: "flex", justifyContent: "center" }}>Our Founders</h3>
+              <p>Guided by deep expertise and a shared vision, the founders of Futurix Technologies bring together decades of experience in technology, cybersecurity, and strategic business innovation.</p>
+              <p>their complementary strengths—Sachin’s technical depth and Kunal’s strategic business insight—form the cornerstone of Futurix Technologies, ensuring we build lasting partnerships grounded in reliability, innovation, and excellence.</p>
+            </div>
             {founders.map((founder, index) => (
               <div key={index} className="founder-card display-flex">
                 <div className="founder-image-container ">
-                  <img 
-                    src={founder.image} 
+                  <img
+                    src={founder.image}
                     alt={founder.alt}
                     className="founder-image"
                   />
@@ -118,13 +123,13 @@ const Teams = () => {
         <div className="team-intro">
           <h3 className="section-title">Our Team</h3>
           <p>
-            Our team consists of skilled professionals specializing in IT infrastructure, networking, 
-            cybersecurity, cloud solutions, application development, and managed IT services. Each team 
-            member is aligned with our customer-first approach, ensuring consistent quality, timely 
+            Our team consists of skilled professionals specializing in IT infrastructure, networking,
+            cybersecurity, cloud solutions, application development, and managed IT services. Each team
+            member is aligned with our customer-first approach, ensuring consistent quality, timely
             execution, and dependable support across all engagements.
           </p>
           <p>
-            We work collaboratively to design and deliver technology solutions that align with our 
+            We work collaboratively to design and deliver technology solutions that align with our
             clients' business objectives and growth strategies.
           </p>
         </div>
@@ -135,8 +140,8 @@ const Teams = () => {
             <div key={index} className="team-member-card">
               <div className="team-member-header">
                 <div className="team-member-image-container">
-                  <img 
-                    src={member.image} 
+                  <img
+                    src={member.image}
                     alt={member.alt}
                     className="team-member-image"
                   />
@@ -146,10 +151,10 @@ const Teams = () => {
                   <p className="team-member-role">{member.role}</p>
                 </div>
               </div>
-              
+
               <div className="team-member-content">
                 <p className="team-member-description">{member.description}</p>
-                
+
                 <div className="team-member-expertise">
                   <h5>Expertise & Responsibilities</h5>
                   <ul>
@@ -198,7 +203,7 @@ const Teams = () => {
           </div>
         </div>
       </div>
-    </section>
+    </section >
   );
 };
 

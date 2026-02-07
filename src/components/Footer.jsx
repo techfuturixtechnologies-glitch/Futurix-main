@@ -1,8 +1,24 @@
 // src/components/Footer.jsx
 import React from 'react';
 import './Footer.css';
+import { useNavigate } from 'react-router-dom';
 
 const Footer = () => {
+    const navigate = useNavigate();
+    const handleNavigationWithScroll = (sectionId) => {
+        if (location.pathname === '/') {
+            // Already on home page, just scroll
+            document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+        } else {
+            // Navigate to home page first, then scroll after page loads
+            navigate('/');
+
+            // Wait a bit for the home page to load, then scroll
+            setTimeout(() => {
+                document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+            }, 100);
+        }
+    };
     return (
         <footer className="footer" id="contact">
             <div className="container">
@@ -34,11 +50,23 @@ const Footer = () => {
                     <div className="footer-section">
                         <h4>Quick Links</h4>
                         <ul>
-                            <li><button onClick={() => document.getElementById('home').scrollIntoView({ behavior: 'smooth' })}>Home</button></li>
-                            <li><button onClick={() => document.getElementById('about').scrollIntoView({ behavior: 'smooth' })}>About</button></li>
-                            <li><button onClick={() => document.getElementById('services').scrollIntoView({ behavior: 'smooth' })}>Services</button></li>
-                            <li><button onClick={() => document.getElementById('teams').scrollIntoView({ behavior: 'smooth' })}>Team</button></li>
+                            <li>
+                                <button onClick={() => handleNavigationWithScroll('home')}>Home</button>
+                            </li>
+                            <li>
+                                <button onClick={() => handleNavigationWithScroll('about')}>About</button>
+                            </li>
+                            <li>
+                                <button onClick={() => handleNavigationWithScroll('services')}>Services</button>
+                            </li>
+                            <li>
+                                <button onClick={() => handleNavigationWithScroll('teams')}>Team</button>
+                            </li>
+                            <li>
+                                <button onClick={() => navigate('/careers')}>Join Our Team</button>
+                            </li>
                         </ul>
+
                     </div>
                 </div>
 
