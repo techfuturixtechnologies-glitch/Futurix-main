@@ -50,7 +50,7 @@ const Services = () => {
     ];
 
     return (
-        <div className="services-page">
+        <div className="services-page" id='services'>
             {/* Hero Section */}
             <section className="services-hero">
                 <div className="container">
@@ -62,10 +62,6 @@ const Services = () => {
             {/* Services Section */}
             <section className="services-section">
                 <div className="container">
-                    <div className="section-header">
-                        <h2>What We Offer</h2>
-                        <p className="section-subtitle">End-to-end IT services that drive efficiency, security, and innovation.</p>
-                    </div>
                     <div className="services-grid">
                         {services.map((service, index) => (
                             <div key={index} className="service-card">

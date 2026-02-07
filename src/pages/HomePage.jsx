@@ -20,7 +20,6 @@ const HomePage = () => {
                 <Teams />
                 {/* Contact section will be added later */}
             </main>
-
         </div>
     );
 };
