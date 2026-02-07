@@ -184,7 +184,7 @@ const CareersPage = () => {
                             <div className="step-number">2</div>
                             <h3>Submit Your Application</h3>
                             <p>Email your complete application to:</p>
-                            <div className="email-contact">
+                            <div className="email-contact ">
                                 <a href="mailto:futurixtechnologies9@gmail.com" className="email-link">
                                     <span className="email-icon">📧</span>
                                     <span>futurixtechnologies9@gmail.com</span>
