@@ -7,7 +7,7 @@ const Teams = () => {
     {
       name: "Mr. Sachin Pandey",
       role: "Founder & Technology Lead",
-      image: "/images/team/SachinPandey.jpeg",
+      image: "/images/team/sachinpandey.jpeg",
       alt: "Sachin Pandey - Founder",
       description: "Mr. Sachin Pandey brings over 18 years of comprehensive experience in the IT industry, with strong expertise across technology, cybersecurity, and education.",
       details: [
@@ -95,7 +95,7 @@ const Teams = () => {
               <p>their complementary strengths—Sachin’s technical depth and Kunal’s strategic business insight—form the cornerstone of Futurix Technologies, ensuring we build lasting partnerships grounded in reliability, innovation, and excellence.</p>
             </div>
             {founders.map((founder, index) => (
-              <div key={index} className="founder-card display-flex">
+              <div key={index} className="founder-card display-flex ">
                 <div className="founder-image-container ">
                   <img
                     src={founder.image}

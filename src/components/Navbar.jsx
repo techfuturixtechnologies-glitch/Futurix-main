@@ -100,14 +100,11 @@ const Navbar = () => {
         <div className="nav-container">
           <div className="nav-logo">
             <img
-              src="/images/futurix-logo.png"
+              src="/images/logofuturix.png"
               alt="Futurix Technologies Logo"
               className="logo"
+              style={{height:"10%", width: "10"}}
             />
-            <h1 className="logo-text">
-              <span className="futurix">FUTURIX</span>
-              <span className="technologies">TECHNOLOGIES</span>
-            </h1>
           </div>
 
           <button

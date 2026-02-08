@@ -2,7 +2,11 @@
    TOP SOCIAL STRIP
 ========================= */
 .top-strip {
-  background-color: #8A4791;
+  background: linear-gradient(90deg,
+      #b40d0d 0%,
+      #e44b6f 25%,
+      #9b6bb3 55%,
+      #325aa4 100%);
   ;
   color: #ffffff;
   height: 36px;
@@ -52,6 +56,26 @@
 /* =========================
    NAVBAR
 ========================= */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  /* margin-bottom: 1.5rem; */
+  flex-wrap: nowrap;
+}
+
+.nav-logo .logo {
+  width: 100px !important;
+  height: 50% !important;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background: white;
+  padding: 5px;
+}
+
+
+
 .navbar {
   background: #ffffff;
   position: fixed;
@@ -71,41 +95,9 @@
   align-items: center;
 }
 
-/* LOGO */
-.nav-logo {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  background-color: #fff;
-  padding: 5px;
-}
 
-.logo {
-  border-radius: 10%;
-  height: 45px;
-  width: 55px;
-}
 
-/* LOGO TEXT */
-.logo-text {
-  font-family: 'Poppins', 'Montserrat', Arial, sans-serif;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
-}
 
-.futurix {
-  color: #e53935;
-  font-size: 18px;
-}
-
-.technologies {
-  color: #2b2b2b;
-  font-size: 18px;
-}
 
 /* MENU */
 .nav-menu {
