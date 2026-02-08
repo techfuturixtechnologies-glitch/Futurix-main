@@ -404,7 +404,7 @@ body {
 }
 
 .services-hero {
-  background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
+  background: linear-gradient(135deg, #2B60B5 20%, #22D3EE 100%);
   color: white;
   padding: 100px 0 80px;
   text-align: center;
@@ -536,7 +536,7 @@ body {
 
 /* CTA Section */
 .services-cta {
-  background: linear-gradient(135deg, #2d3748 0%, #1a365d 100%);
+  background: linear-gradient(135deg, #3B82F6 20%, #1a365d 100%);
   color: white;
   padding: 80px 0;
   text-align: center;

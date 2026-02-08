@@ -55,7 +55,7 @@ const CareersPage = () => {
     ];
 
     return (
-        <div className="careers-page">
+        <div className="careers-page" id='careers'>
             {/* Hero Section */}
             <section className="careers-hero">
                 <div className="container">

@@ -10,7 +10,7 @@ import {
   FaXTwitter,
   FaLocationDot
 } from 'react-icons/fa6';
-import {  useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -25,6 +25,11 @@ const Navbar = () => {
     }
 
     if (location.pathname === '/') {
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    }
+    if (sectionId === 'careers') {
+      navigate('/careers');
       // Already on home page, use the existing scrollToSection function
       scrollToSection(sectionId);
     } else {
@@ -123,8 +128,8 @@ const Navbar = () => {
             <li><button onClick={() => handleNavigationWithScroll('services')}>Services</button></li>
             <li><button onClick={() => handleNavigationWithScroll('teams')}>Team</button></li>
             <li><button onClick={() => handleNavigationWithScroll('contact')}>Contact</button></li>
+            <li><button onClick={() => handleNavigationWithScroll('careers')}>Careers</button></li>
             {/* Add Careers button if you want it too */}
-            <li><button onClick={() => navigate('/careers')}>Careers</button></li>
           </ul>
 
 
