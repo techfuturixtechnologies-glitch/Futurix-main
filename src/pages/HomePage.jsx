@@ -7,6 +7,7 @@ import Home from '../sections/Home';
 import About from '../sections/About';
 import Services from '../sections/Services';
 import Teams from '../sections/Teams';
+import ContactForm from '../sections/Contact';
 
 
 const HomePage = () => {
@@ -18,7 +19,8 @@ const HomePage = () => {
                 <About />
                 <Services />
                 <Teams />
-                {/* Contact section will be added later */}
+                <ContactForm />
+
             </main>
         </div>
     );
