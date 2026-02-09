@@ -68,7 +68,7 @@
     display: flex;
     flex-direction: row;
     justify-content: start;
-    margin-left:2rem;
+    margin-left: 2rem;
     gap: 5rem;
 
 
@@ -87,13 +87,24 @@
     border-radius: 100%;
     background: linear-gradient(20deg,
             #660000 10%,
-            #fff 30%, 
+            #fff 30%,
             #0068d6 55%,
             #fe6202 90%);
     ;
     height: 32vh;
     width: 32vh;
 
+}
+
+.founders-name {
+    font-weight: bold;
+    color: white;
+    font-size: 48px;
+}
+
+.founders-designation {
+    color: white;
+    font-size: 18px;
 }
 
 .founder-card:hover .founder-image {
@@ -167,7 +178,63 @@
 /* Mobile responsiveness */
 @media (max-width: 768px) {
 
+    .founder-image-container {
+        display: flex;
+        justify-content: center;
+        height: 50%;
+        padding: 20px 0px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        width: 100%;
+    }
 
+    .founder-title-container {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        align-items: center;
+        margin-left: 10px;
+        gap: 2rem;
+    }
+
+    .Mcontainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100%;
+        background: linear-gradient(20deg,
+                #660000 10%,
+                #fff 30%,
+                #0068d6 55%,
+                #fe6202 90%);
+        ;
+        height: 105px;
+        width: 105px;
+
+
+    }
+
+    .founder-image {
+        border-radius: 100%;
+        height: 100px;
+        width: 100px;
+        object-fit: fill;
+    }
+
+
+
+    .founders-name {
+        font-weight: bold;
+        color: white;
+        font-size: 22px;
+    }
+
+    .founders-designation {
+        width: 100%;
+        max-width: max-content;
+        color: white;
+        font-size: 12px;
+    }
 
     .founder-info {
         padding: 1.5rem;

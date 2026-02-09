@@ -107,8 +107,8 @@ const Teams = () => {
                     </div>
                     <div className="founder-badge">Founder</div>
                     <div style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}>
-                      <div style={{ fontSize: "48px", fontWeight: "bold", color: "#fff" }}>{founder.name}</div>
-                      <p style={{ fontSize: "18px", color: "#fff" }}>{founder.role} – Futurix Technologies</p>
+                      <div className='founders-name' >{founder.name}</div>
+                      <p className='founders-designation'>{founder.role} – Futurix Technologies</p>
                     </div>
                   </div>
                 </div>
