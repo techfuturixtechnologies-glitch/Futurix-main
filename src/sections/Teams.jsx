@@ -77,20 +77,20 @@ const Teams = () => {
     <section id="teams" className="teams-section">
       <div className="container">
         {/* Section Header */}
-        <div className="section-header">
+        {/* <div className="section-header">
           <h2>Meet Our Founders & Team</h2>
           <p className="section-subtitle">
             At Futurix Technologies, our success is driven by experienced leadership and a dedicated team
             committed to delivering secure, scalable, and future-ready technology solutions.
           </p>
-        </div>
+        </div> */}
 
         <div className="founders-section">
           {/* Founders Section */}
 
           <div className="founders-grid">
             <div className="team-intro">
-              <h3 className="section-title" style={{ display: "flex", justifyContent: "center" }}>Our Founders</h3>
+              <h3 className="founders-title" style={{ display: "flex", justifyContent: "center", color: "#000000" }}>Our Founders</h3>
               <p>Guided by deep expertise and a shared vision, the founders of Futurix Technologies bring together decades of experience in technology, cybersecurity, and strategic business innovation.</p>
               <p>their complementary strengths—Sachin’s technical depth and Kunal’s strategic business insight—form the cornerstone of Futurix Technologies, ensuring we build lasting partnerships grounded in reliability, innovation, and excellence.</p>
             </div>
@@ -121,7 +121,7 @@ const Teams = () => {
 
         {/* Team Introduction */}
         <div className="team-intro">
-          <h3 className="section-title">Our Team</h3>
+          <h3 className="teams-title">Our Team</h3>
           <p>
             Our team consists of skilled professionals specializing in IT infrastructure, networking,
             cybersecurity, cloud solutions, application development, and managed IT services. Each team

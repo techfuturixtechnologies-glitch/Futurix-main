@@ -382,6 +382,21 @@ body {
   background: #f7fafc;
 }
 
+.about-title {
+  font-size: 3rem;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+    margin-bottom: 1rem;
+    background: linear-gradient(90deg,
+      #b40d0d 0%,
+      #e44b6f 25%,
+      #9b6bb3 55%,
+      #325aa4 100%);
+  ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
 .about-section h2 {
   text-align: center;
   font-size: 2.5rem;
@@ -695,6 +710,37 @@ section {
   display: flex;
   flex-direction: row;
   min-height: 350px;
+}
+.founders-title {
+  font-size: 3rem;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+    margin-bottom: 1rem;
+    background: linear-gradient(90deg,
+      #b40d0d 0%,
+      #e44b6f 25%,
+      #9b6bb3 55%,
+      #325aa4 100%);
+  ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.teams-title {
+  font-size: 3rem;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+    margin-bottom: 1rem;
+    background: linear-gradient(90deg,
+      #b40d0d 0%,
+      #e44b6f 25%,
+      #9b6bb3 55%,
+      #325aa4 100%);
+  ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 /* Make founder cards side-by-side on larger screens */

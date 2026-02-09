@@ -6,7 +6,7 @@ const About = () => {
     return (
         <section id="about" className="about-section">
             <div className="container">
-                <h2>About Futurix Technologies</h2>
+                <div className="about-title "style={{textAlign:"center"}}>About Futurix Technologies</div>
                 <div className="about-content">
                     <p>
                         Futurix Technologies was established with a vision to become a trusted technology partner
