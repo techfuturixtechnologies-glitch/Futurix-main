@@ -94,8 +94,8 @@ const ContactForm = () => {
                     subject: formData.subject || "New Contact Form Inquiry",
                     service: formData.service ? serviceOptions.find(opt => opt.value === formData.service)?.label : "Not specified",
                     message: formData.message,
-                    to_email: "your-email@futurixstudios.com", // Your email
-                    to_name: "Futurix Studios Team",
+                    to_email: "kutubmerchant598@gmail.com", // Your email
+                    to_name: "Futurix Technologies Team",
                     date: new Date().toLocaleDateString(),
                     time: new Date().toLocaleTimeString(),
                     service_description: formData.service ? serviceOptions.find(opt => opt.value === formData.service)?.description : ""
@@ -110,13 +110,13 @@ const ContactForm = () => {
                 {
                     user_name: formData.user_name,
                     user_email: formData.user_email,
-                    subject: formData.subject || "Thank you for contacting Futurix Studios",
+                    subject: formData.subject || "Thank you for contacting Futurix technologies",
                     service: formData.service ? serviceOptions.find(opt => opt.value === formData.service)?.label : "General Inquiry",
                     message: formData.message,
-                    from_email: "hello@futurixstudios.com",
-                    from_name: "Futurix Studios",
+                    from_email: "futurixtechnologies9@gmail.com",
+                    from_name: "Futurix Technologies",
                     date: new Date().toLocaleDateString(),
-                    reply_to: "hello@futurixstudios.com",
+                    reply_to: formData.user_email,
                     thank_you_note: `Thank you for your interest in our ${formData.service ? serviceOptions.find(opt => opt.value === formData.service)?.label : "services"}. We'll review your inquiry and get back to you within 24 hours.`
                 },
                 EMAILJS_PUBLIC_KEY
@@ -186,7 +186,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-text">
                                 <h3>Email Us</h3>
-                                <p>hello@futurixstudios.com</p>
+                                <p>futurixtechnologies9@gmail.com</p>
                             </div>
                         </div>
 
@@ -198,7 +198,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-text">
                                 <h3>Call Us</h3>
-                                <p>+1 (555) 123-4567</p>
+                                <p>02246073366 | +91 9167824563</p>
                             </div>
                         </div>
 
@@ -210,7 +210,9 @@ const ContactForm = () => {
                             </div>
                             <div className="info-text">
                                 <h3>Visit Us</h3>
-                                <p>123 Innovation Drive, Tech City</p>
+                                <p>1103/1104, One Platinum, Sector 15,
+                                    Above Max Showroom, Belapur – 400614
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -267,7 +269,7 @@ const ContactForm = () => {
                                         name="user_phone"
                                         value={formData.user_phone}
                                         onChange={handleInputChange}
-                                        placeholder="+1 (555) 123-4567"
+                                        placeholder="+91 999-271-2152"
                                         disabled={isSubmitting}
                                         className="form-input"
                                     />

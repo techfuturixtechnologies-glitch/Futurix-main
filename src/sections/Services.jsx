@@ -3,6 +3,15 @@ import React from 'react';
 import '../index.css';
 
 const Services = () => {
+
+    const scrollToSection = (id) => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+        setIsMenuOpen(false);
+    };
+
     const services = [
         {
             title: 'IT Infrastructure Solutions',
@@ -65,7 +74,7 @@ const Services = () => {
                     <div className="services-grid">
                         {services.map((service, index) => (
                             <div key={index} className="service-card">
-                                <div className='benefit-header' style={{ display: "flex", justifyContent: "flex-start", alignItems: "center",gap: "15px" }}>
+                                <div className='benefit-header' style={{ display: "flex", justifyContent: "flex-start", alignItems: "center", gap: "15px" }}>
                                     <div className="benefit-icon" style={{ marginBottom: "0" }}>
                                         <span className="benefit-number">0{index + 1}</span>
                                     </div>
@@ -107,12 +116,12 @@ const Services = () => {
                 <div className="container">
                     <h2>Ready to Transform Your IT Infrastructure?</h2>
                     <p>Contact us today to discuss how our services can support your business goals.</p>
-                    <button className="cta-button" onClick={() => window.location.href = '/contact'}>
+                    <button className="cta-button" onClick={() => scrollToSection("contact")}>
                         Get In Touch
                     </button>
                 </div>
-            </section>
-        </div>
+            </section >
+        </div >
     );
 };
 
