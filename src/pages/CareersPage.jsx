@@ -58,9 +58,9 @@ const CareersPage = () => {
         <div className="careers-page" id='careers'>
             {/* Hero Section */}
             <section className="careers-hero">
-                <div className="container">
-                    <h1>Join Our Team</h1>
-                    <p className="subtitle">
+                <div className="container careers-hero">
+                    <h1 className="careers-title">Join Our Team</h1>
+                    <p className="careers-subtitle">
                         Build Your Career with Futurix Technologies
                     </p>
                 </div>
