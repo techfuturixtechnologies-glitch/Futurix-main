@@ -88,12 +88,12 @@
     .careers-hero-alt {
         padding: 2.5rem 2rem;
     }
-    
+
     .careers-title-alt {
         font-size: 2.75rem;
         margin-bottom: 1rem;
     }
-    
+
     .careers-subtitle-alt {
         font-size: 1.25rem;
         line-height: 1.6;
@@ -105,12 +105,12 @@
     .careers-hero-alt {
         padding: 3.5rem 3rem;
     }
-    
+
     .careers-title-alt {
         font-size: 3.5rem;
         margin-bottom: 1.25rem;
     }
-    
+
     .careers-subtitle-alt {
         font-size: 1.5rem;
     }
@@ -367,7 +367,7 @@
 }
 
 .email-link {
-     display: flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
     gap: 5px;
@@ -483,4 +483,17 @@
         width: 100%;
         max-width: 300px;
     }
+
+    .process-step {
+        text-align: start;
+        padding: 30px;
+        background: #f8f9fa;
+        border-radius: 10px;
+    }
+
+    .application-section h2 {
+        text-align: start;
+        margin-left: 5%;
+    }
+
 }
