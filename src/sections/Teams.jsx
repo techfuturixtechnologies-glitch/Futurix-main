@@ -1,6 +1,6 @@
 // src/sections/Teams.jsx
 import React from 'react';
-import '../index.css';
+import './Teams.css';
 
 const Teams = () => {
   const founders = [
@@ -95,18 +95,25 @@ const Teams = () => {
               <p>their complementary strengths—Sachin’s technical depth and Kunal’s strategic business insight—form the cornerstone of Futurix Technologies, ensuring we build lasting partnerships grounded in reliability, innovation, and excellence.</p>
             </div>
             {founders.map((founder, index) => (
-              <div key={index} className="founder-card display-flex ">
+              <div key={index} className="founder-card ">
                 <div className="founder-image-container ">
-                  <img
-                    src={founder.image}
-                    alt={founder.alt}
-                    className="founder-image"
-                  />
-                  <div className="founder-badge">Founder</div>
+                  <div className="founder-title-container ">
+                    <div className='Mcontainer'>
+                      <img
+                        src={founder.image}
+                        alt={founder.alt}
+                        className='founder-image'
+                      />
+                    </div>
+                    <div className="founder-badge">Founder</div>
+                    <div style={{ display: "flex", flexDirection: "column", justifyContent: "center" }}>
+                      <div style={{ fontSize: "48px", fontWeight: "bold", color: "#fff" }}>{founder.name}</div>
+                      <p style={{ fontSize: "18px", color: "#fff" }}>{founder.role} – Futurix Technologies</p>
+                    </div>
+                  </div>
                 </div>
                 <div className="founder-info">
-                  <h4>{founder.name}</h4>
-                  <p className="founder-role">{founder.role} – Futurix Technologies</p>
+
                   <p className="founder-description">{founder.description}</p>
                   <ul className="founder-details">
                     {founder.details.map((detail, idx) => (
