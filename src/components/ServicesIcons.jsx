@@ -103,3 +103,49 @@ export const CloudIcon = () => (
         <path d="M60 72V88 M54 78L60 72L66 78" stroke="#5C6BC0" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
     </IconWrapper>
 );
+
+
+
+export const PeopleIcon = () => (
+    <IconWrapper>
+        <rect x="5" y="5" width="110" height="110" rx="24" fill="#0a9d0a" />
+        <g transform="translate(25, 35)">
+            <circle cx="35" cy="15" r="12" fill="black" />
+            <path d="M10,50 Q10,35 35,35 Q60,35 60,50" fill="black" />
+            <circle cx="15" cy="22" r="9" fill="#b5b5b5" />
+            <circle cx="55" cy="22" r="9" fill="#b5b5b5" />
+        </g>
+    </IconWrapper>
+);
+
+export const ExpertiseIcon = () => (
+    <IconWrapper>
+        <rect x="5" y="5" width="110" height="110" rx="24" fill="#000000" />
+        <g transform="translate(30, 30)">
+            <path d="M30,5 L55,20 L55,50 L30,65 L5,50 L5,20 Z" stroke="#4A90E2" strokeWidth="4" fill="none" />
+            <path d="M30,15 L45,25 L45,45 L30,55 L15,45 L15,25 Z" fill="white" />
+        </g>
+    </IconWrapper>
+);
+
+export const TrustIcon = () => (
+    <IconWrapper>
+        <rect x="5" y="5" width="110" height="110" rx="24" fill="#b17900" />
+        <g transform="translate(25, 30)">
+            <path d="M10,40 Q35,10 60,40" stroke="white" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <path d="M15,45 L30,35 L45,45 L60,35" stroke="#4A90E2" strokeWidth="6" fill="none" strokeLinecap="round" />
+        </g>
+    </IconWrapper>
+);
+
+export const CustomizedIcon = () => (
+    <IconWrapper>
+        <rect x="5" y="5" width="110" height="110" rx="24" fill="#5d0056" />
+        <g transform="translate(30, 30)">
+            <rect x="5" y="5" width="20" height="20" rx="4" fill="white" />
+            <rect x="35" y="5" width="20" height="20" rx="4" fill="#4A90E2" />
+            <rect x="5" y="35" width="20" height="20" rx="4" fill="#4A90E2" />
+            <rect x="35" y="35" width="20" height="20" rx="4" fill="white" />
+        </g>
+    </IconWrapper>
+);

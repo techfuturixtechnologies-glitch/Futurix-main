@@ -20,7 +20,11 @@ import {
     SecurityIcon,
     CloudIcon,
     CodeIcon,
-    SupportIcon
+    SupportIcon,
+    PeopleIcon,
+    ExpertiseIcon,
+    TrustIcon,
+    CustomizedIcon
 } from "../components/ServicesIcons";
 
 
@@ -92,31 +96,30 @@ const Services = () => {
     const whyWorkWithUs = [
         {
             title: 'People-Driven Approach',
-            description: 'We believe technology succeeds when it is backed by the right people. Our team is approachable, responsive, and committed to understanding client needs in depth.',
-            icon: <FaUsers size={26} />
+            description: 'We believe technology succeeds when it is backed by the right people...',
+            icon: <PeopleIcon />
         },
         {
             title: 'Experience & Expertise',
-            description: 'With strong leadership and hands-on technical expertise, we bring industry best practices and proven methodologies to every project.',
-            icon: <FaUserTie size={26} />
+            description: 'With strong leadership and hands-on technical expertise...',
+            icon: <ExpertiseIcon />
         },
         {
             title: 'Trust & Transparency',
-            description: 'We value long-term relationships built on honesty, clear communication, and transparent pricing and processes.',
-            icon: <FaHandshake size={26} />
+            description: 'We value long-term relationships built on honesty and clear communication...',
+            icon: <TrustIcon />
         },
         {
             title: 'Customized Solutions',
-            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored to meet specific business requirements and operational goals.',
-            icon: <FaCogs size={26} />
+            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored...',
+            icon: <CustomizedIcon />
         },
         {
             title: 'Reliable Support',
-            description: 'From implementation to ongoing support, our team remains engaged to ensure continuity, security, and performance.',
-            icon: <FaLifeRing size={26} />
+            description: 'From implementation to ongoing support, our team remains engaged...',
+            icon: <SupportIcon /> // The one we built in the previous step
         }
     ];
-
 
     return (
         <div className="services-page" id='services'>
