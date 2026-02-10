@@ -209,7 +209,7 @@ const CareersPage = () => {
                 <div className="container">
                     <h2>Have Questions?</h2>
                     <p>Reach out to our HR team for any queries about positions or the application process.</p>
-                    <div className="cta-buttons">
+                    <div className="cta-buttons-careers">
                         <a href="mailto:futurixtechnologies9@gmail.com" className="cta-btn primary">
                             Email HR Team
                         </a>

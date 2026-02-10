@@ -92,14 +92,27 @@ const Home = () => {
 
             {/* Hero Content */}
             <div className="container hero-content-wrapper">
+                {/* Video Background */}
+                <div className="hero-video-container">
+                    <video
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        className="hero-background-video"
+                    >
+                        <source src="/bgvid.mp4" type="video/mp4" />
+                        {/* Fallback image if video doesn't load */}
+                        {/* <img src="/images/hero-fallback.jpg" alt="Hero Background" /> */}
+                    </video>
+                    {/* Optional overlay for better text readability */}
+                    {/* <div className="video-overlay"></div> */}
+                </div>
+
                 <div className="hero-content">
-                    <h1>Enabling Business Growth Through Secure and Intelligent Technology Solutions</h1>
+                    <div className='hero-content-title'>Enabling Business Growth Through Secure and Intelligent Technology Solutions</div>
                     <p className="tagline">Your Trusted Technology Partner</p>
-                    <p className="intro">
-                        Futurix Technologies provides end-to-end IT solutions tailored to meet evolving business demands.
-                        With a focus on reliability, security, and performance, we help organizations streamline operations
-                        and achieve their digital transformation goals with confidence.
-                    </p>
+
                     <div className="cta-buttons">
                         <button
                             className="btn-primary"

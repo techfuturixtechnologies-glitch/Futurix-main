@@ -418,7 +418,7 @@
     opacity: 0.9;
 }
 
-.cta-buttons {
+.cta-buttons-careers {
     display: flex;
     gap: 20px;
     justify-content: center;
@@ -474,7 +474,7 @@
         grid-template-columns: 1fr;
     }
 
-    .cta-buttons {
+    .cta-buttons-careers {
         flex-direction: column;
         align-items: center;
     }
