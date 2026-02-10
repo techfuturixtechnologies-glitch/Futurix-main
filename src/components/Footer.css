@@ -81,13 +81,13 @@
   height: 40px;
   background: #ffffff;
   border-radius: 50%;
-  color: rgb(187, 0, 0);
+  color: rgb(0, 36, 241);
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
 .social-icon:hover {
-  background: #4299e1;
+  background: #c30000;
   transform: translateY(-2px);
 }
 
@@ -101,7 +101,7 @@
 
 .footer-section h4 {
   margin-bottom: 1rem;
-  color: rgb(199, 25, 12);
+  color: rgb(145, 215, 255);
   font-size: 1.1rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -135,7 +135,7 @@
 
 .footer-links ul li button:hover {
 
-  color: #fff;
+  color: #ff3d3d;
   transform: translateX(5px);
   
 }
@@ -169,7 +169,7 @@
   content: "•";
   position: absolute;
   left: 0;
-  color: rgb(199, 25, 12);
+  color: rgb(145, 215, 255);
   font-size: 1.5em;
   top: -2px;
 }
