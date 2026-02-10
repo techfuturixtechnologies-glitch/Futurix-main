@@ -1,5 +1,5 @@
 // src/components/Footer.jsx
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import './Footer.css';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { FaEnvelope, FaFacebookF, FaInstagram, FaLinkedinIn, FaLocationDot, FaWhatsapp, FaXTwitter } from 'react-icons/fa6';
@@ -7,33 +7,56 @@ import { FaEnvelope, FaFacebookF, FaInstagram, FaLinkedinIn, FaLocationDot, FaWh
 const Footer = () => {
     const navigate = useNavigate();
     const location = useLocation();
+    const navMenuRef = useRef(null);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
 
 
     const handleNavigationWithScroll = (sectionId) => {
-        // Close mobile menu if open
+        // Close mobile menu
         if (isMenuOpen) {
             setIsMenuOpen(false);
         }
 
-        if (location.pathname === '/') {
-            // Already on home page, use the existing scrollToSection function
-            scrollToSection(sectionId);
-        }
-        if (sectionId === 'careers') {
-            navigate('/careers');
-            // Already on home page, use the existing scrollToSection function
-            scrollToSection(sectionId);
-        }
-        else if (sectionId === 'about') {
-            navigate('/about');
-            // Already on home page, use the existing scrollToSection function
-            scrollToSection(sectionId);
-        }
-        else {
-            // On other pages, navigate to home with scroll target in state
-            navigate('/', { state: { scrollTo: sectionId } });
+        const isHome = location.pathname === '/';
+
+        switch (sectionId) {
+            case 'home':
+                if (!isHome) {
+                    navigate('/');
+                } else {
+                    scrollToSection('home');
+                }
+                break;
+
+            case 'about':
+                navigate('/about');
+                break;
+
+            case 'services':
+                navigate('/services');
+                break;
+
+            case 'careers':
+                navigate('/careers');
+                break;
+
+            case 'teams':
+                navigate('/team');
+                break;
+
+            case 'contact':
+                navigate('/contact');
+                break;
+
+            default:
+                // Scroll sections only exist on home page
+                if (isHome) {
+                    scrollToSection(sectionId);
+                } else {
+                    navigate('/', { state: { scrollTo: sectionId } });
+                }
+                break;
         }
     };
 
@@ -102,22 +125,13 @@ const Footer = () => {
                     <div className="footer-links-container">
                         <div className="footer-section footer-links">
                             <h4>Quick Links</h4>
-                            <ul>
-                                <li>
-                                    <button onClick={() => handleNavigationWithScroll('home')}>Home</button>
-                                </li>
-                                <li>
-                                    <button onClick={handleAbout}>About</button>
-                                </li>
-                                <li>
-                                    <button onClick={() => handleNavigationWithScroll('services')}>Services</button>
-                                </li>
-                                <li>
-                                    <button onClick={() => handleNavigationWithScroll('teams')}>Team</button>
-                                </li>
-                                <li>
-                                    <button onClick={handleJoinTeam}>Join Our Team</button>
-                                </li>
+                            <ul ref={navMenuRef} className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
+                                <li><button onClick={() => handleNavigationWithScroll('home')}>Home</button></li>
+                                <li><button onClick={() => handleNavigationWithScroll('about')}>About</button></li>
+                                <li><button onClick={() => handleNavigationWithScroll('services')}>Services</button></li>
+                                <li><button onClick={() => handleNavigationWithScroll('teams')}>Team</button></li>
+                                <li><button onClick={() => handleNavigationWithScroll('contact')}>Contact</button></li>
+                                <li><button onClick={() => handleNavigationWithScroll('careers')}>Careers</button></li>
                             </ul>
                         </div>
 

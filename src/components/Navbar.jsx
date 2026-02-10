@@ -19,45 +19,53 @@ const Navbar = () => {
 
 
   const handleNavigationWithScroll = (sectionId) => {
-    // Close mobile menu if open
+    // Close mobile menu
     if (isMenuOpen) {
       setIsMenuOpen(false);
     }
 
-    if (location.pathname === '/') {
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    if (sectionId === 'careers') {
-      navigate('/careers');
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    else if (sectionId === 'about') {
-      navigate('/about');
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    else if (sectionId === 'teams') {
-      navigate('/team');
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    else if (sectionId === 'contact') {
-      navigate('/contact');
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    else if (sectionId === 'services') {
-      navigate('/services');
-      // Already on home page, use the existing scrollToSection function
-      scrollToSection(sectionId);
-    }
-    else {
-      // On other pages, navigate to home with scroll target in state
-      navigate('/', { state: { scrollTo: sectionId } });
+    const isHome = location.pathname === '/';
+
+    switch (sectionId) {
+      case 'home':
+        if (!isHome) {
+          navigate('/');
+        } else {
+          scrollToSection('home');
+        }
+        break;
+
+      case 'about':
+        navigate('/about');
+        break;
+
+      case 'services':
+        navigate('/services');
+        break;
+
+      case 'careers':
+        navigate('/careers');
+        break;
+
+      case 'teams':
+        navigate('/team');
+        break;
+
+      case 'contact':
+        navigate('/contact');
+        break;
+
+      default:
+        // Scroll sections only exist on home page
+        if (isHome) {
+          scrollToSection(sectionId);
+        } else {
+          navigate('/', { state: { scrollTo: sectionId } });
+        }
+        break;
     }
   };
+
 
   // Close menu when clicking outside
   useEffect(() => {

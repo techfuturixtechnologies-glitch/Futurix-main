@@ -225,13 +225,14 @@ p {
   .home-section {
     height: auto;
     min-height: 100vh;
-    padding-top: 80px;
+    /* padding-top: 80px; */
     /* For fixed navbar */
   }
 
   /* Optional: Disable video on mobile for performance */
   .hero-background-video {
-    display: none;
+    height: 80vh;
+    /* display: none; */
   }
 
   .video-background-container {

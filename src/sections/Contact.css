@@ -318,7 +318,7 @@
 /* Responsive Design */
 @media (max-width: 768px) {
     .full-width {
-        grid-column: 1;
+        grid-column: ;
     }
 
     .contact-section {
@@ -334,16 +334,16 @@
     }
 
     .contact-content {
-        padding: 2rem;
+        padding: 1rem;
     }
 
     .info-card {
-        padding: 1.25rem;
+        padding: 0.25rem;
     }
 
     .info-icon {
-        width: 48px;
-        height: 48px;
+        width: 30px;
+        height: 30px;
     }
 
     .info-icon svg {
