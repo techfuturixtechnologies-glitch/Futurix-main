@@ -24,7 +24,8 @@ import {
     PeopleIcon,
     ExpertiseIcon,
     TrustIcon,
-    CustomizedIcon
+    CustomizedIcon,
+    NetworkingIcon
 } from "../components/ServicesIcons";
 
 
@@ -67,7 +68,7 @@ const Services = () => {
             icon: <InfrastructureIcon />
         },
         {
-            title: "Network & Cybersecurity Solutions",
+            title: " Cybersecurity Solutions",
             description:
                 "Comprehensive networking and security services including firewalls, endpoint protection, access control, and data security to safeguard critical business assets.",
             icon: <SecurityIcon />
@@ -89,6 +90,12 @@ const Services = () => {
             description:
                 "Proactive IT support, maintenance, and managed services ensuring uninterrupted operations and optimized system performance.",
             icon: <SupportIcon />
+        },
+        {
+            title: "Networking Solutions",
+            description:
+                "Design and implementation of secure, high-performance network infrastructure including LAN, WAN, Wi-Fi, and VPN solutions. Ensuring reliable connectivity, optimized data flow, and scalability to support growing business operations.",
+            icon: <NetworkingIcon />
         }
     ];
 

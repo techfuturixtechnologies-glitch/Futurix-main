@@ -149,3 +149,31 @@ export const CustomizedIcon = () => (
         </g>
     </IconWrapper>
 );
+
+export const NetworkingIcon = () => (
+    <IconWrapper>
+        {/* Background */}
+        <rect x="5" y="5" width="110" height="110" rx="24" fill="#0F766E" />
+
+        {/* Connection lines */}
+        <path
+            d="M60 42 L38 70 M60 42 L82 70"
+            stroke="white"
+            strokeWidth="4"
+            strokeLinecap="round"
+        />
+
+        {/* Nodes */}
+        <circle cx="60" cy="38" r="6" fill="white" />
+        <circle cx="38" cy="74" r="6" fill="white" />
+        <circle cx="82" cy="74" r="6" fill="white" />
+
+        {/* Base line (network backbone) */}
+        <path
+            d="M30 88 H90"
+            stroke="white"
+            strokeWidth="4"
+            strokeLinecap="round"
+        />
+    </IconWrapper>
+);
