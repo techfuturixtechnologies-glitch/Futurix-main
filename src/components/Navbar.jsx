@@ -137,17 +137,13 @@ const Navbar = () => {
             {isMenuOpen ? '✕' : '☰'}
           </button>
 
-          <ul
-            ref={navMenuRef}
-            className={`nav-menu ${isMenuOpen ? 'active' : ''}`}
-          >
+          <ul ref={navMenuRef} className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
             <li><button onClick={() => handleNavigationWithScroll('home')}>Home</button></li>
             <li><button onClick={() => handleNavigationWithScroll('about')}>About</button></li>
             <li><button onClick={() => handleNavigationWithScroll('services')}>Services</button></li>
             <li><button onClick={() => handleNavigationWithScroll('teams')}>Team</button></li>
             <li><button onClick={() => handleNavigationWithScroll('contact')}>Contact</button></li>
             <li><button onClick={() => handleNavigationWithScroll('careers')}>Careers</button></li>
-            {/* Add Careers button if you want it too */}
           </ul>
 
 
