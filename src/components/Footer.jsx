@@ -1,25 +1,70 @@
 // src/components/Footer.jsx
-import React from 'react';
+import React, { useState } from 'react';
 import './Footer.css';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { FaEnvelope, FaFacebookF, FaInstagram, FaLinkedinIn, FaLocationDot, FaWhatsapp, FaXTwitter } from 'react-icons/fa6';
 
 const Footer = () => {
     const navigate = useNavigate();
+    const location = useLocation();
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+
 
     const handleNavigationWithScroll = (sectionId) => {
-        if (window.location.pathname === '/') {
-            document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
-        } else {
-            navigate('/');
-            setTimeout(() => {
-                document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
-            }, 100);
+        // Close mobile menu if open
+        if (isMenuOpen) {
+            setIsMenuOpen(false);
+        }
+
+        if (location.pathname === '/') {
+            // Already on home page, use the existing scrollToSection function
+            scrollToSection(sectionId);
+        }
+        if (sectionId === 'careers') {
+            navigate('/careers');
+            // Already on home page, use the existing scrollToSection function
+            scrollToSection(sectionId);
+        }
+        else if (sectionId === 'about') {
+            navigate('/about');
+            // Already on home page, use the existing scrollToSection function
+            scrollToSection(sectionId);
+        }
+        else {
+            // On other pages, navigate to home with scroll target in state
+            navigate('/', { state: { scrollTo: sectionId } });
         }
     };
 
+    const scrollToSection = (id) => {
+        const element = document.getElementById(id);
+
+        if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+        setIsMenuOpen(false);
+    };
+
+
+    // Handle "Join Our Team" navigation separately since it goes to a different page
+    const handleJoinTeam = () => {
+        if (isMenuOpen) {
+            setIsMenuOpen(false);
+        }
+        navigate('/careers');
+    };
+
+    // Handle "About" page navigation
+    const handleAbout = () => {
+        if (isMenuOpen) {
+            setIsMenuOpen(false);
+        }
+        navigate('/about');
+    };
+
     return (
-        <footer className="footer" id="contact">
+        <footer className="footer" id="footer">
             <div className="container">
                 <div className="footer-content">
                     {/* Logo and Description */}
@@ -29,14 +74,14 @@ const Footer = () => {
                                 src="/images/logofuturix.png"
                                 alt="Futurix Technologies Logo"
                                 className="logo"
-                                style={{ height: "10%", width: "10" }}
+                                style={{ height: "10%", width: "10%" }}
                             />
                         </div>
                         <p className="company-description">
                             Delivering comprehensive and future-ready IT solutions for modern businesses.
                         </p>
 
-                        {/* Social Media Icons (Optional - Modern websites often have these) */}
+                        {/* Social Media Icons */}
                         <div className="social-icons">
                             <a href="#" className="social-icon" aria-label="LinkedIn">
                                 <FaLinkedinIn />
@@ -51,8 +96,6 @@ const Footer = () => {
                                 <FaInstagram />
                             </a>
                         </div>
-
-
                     </div>
 
                     {/* Quick Links and Services in one row on desktop, stacked on mobile */}
@@ -64,7 +107,7 @@ const Footer = () => {
                                     <button onClick={() => handleNavigationWithScroll('home')}>Home</button>
                                 </li>
                                 <li>
-                                    <button onClick={() => handleNavigationWithScroll('about')}>About</button>
+                                    <button onClick={handleAbout}>About</button>
                                 </li>
                                 <li>
                                     <button onClick={() => handleNavigationWithScroll('services')}>Services</button>
@@ -73,7 +116,7 @@ const Footer = () => {
                                     <button onClick={() => handleNavigationWithScroll('teams')}>Team</button>
                                 </li>
                                 <li>
-                                    <button onClick={() => navigate('/careers')}>Join Our Team</button>
+                                    <button onClick={handleJoinTeam}>Join Our Team</button>
                                 </li>
                             </ul>
                         </div>
@@ -91,7 +134,7 @@ const Footer = () => {
                     {/* Contact Information */}
                     <div className="footer-section footer-contact">
                         <h4>Contact Information</h4>
-                        <div className="contact-info">
+                        <div className="contact-info ">
                             <div className="contact-item">
                                 <span className="contact-label">Email:</span>
                                 <a href="mailto:futurixtechnologies9@gmail.com">futurixtechnologies9@gmail.com</a>
@@ -113,8 +156,6 @@ const Footer = () => {
                                 </address>
                             </div>
                         </div>
-
-
                     </div>
                 </div>
 
@@ -131,4 +172,4 @@ const Footer = () => {
     );
 };
 
-export default Footer;
+export default Footer;  

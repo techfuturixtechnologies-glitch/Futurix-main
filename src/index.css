@@ -6,13 +6,23 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
   line-height: 1.6;
   color: #333;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+
+p {
+  font-weight: 400;
+}
+
+.small-text {
+  font-weight: 300;
 }
 
 .container {
@@ -384,19 +394,20 @@ body {
 
 .about-title {
   font-size: 3rem;
-    font-weight: 800;
-    color: rgb(0, 0, 0);
-    margin-bottom: 1rem;
-    background: linear-gradient(90deg,
+  font-weight: 800;
+  color: rgb(0, 0, 0);
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg,
       #b40d0d 0%,
       #e44b6f 25%,
       #9b6bb3 55%,
       #325aa4 100%);
   ;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
+
 .about-section h2 {
   text-align: center;
   font-size: 2.5rem;
@@ -422,6 +433,15 @@ body {
   padding-top: 80px;
   /* Adjust based on your navbar height */
 }
+
+.benefit-illustration svg {
+  color: rgb(0, 85, 182);
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+}
+
+
 
 .services-hero {
   background: linear-gradient(135deg, #2B60B5 20%, #22D3EE 100%);
@@ -486,6 +506,10 @@ body {
 
 .service-card,
 .benefit-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
   background: white;
   border-radius: 10px;
   padding: 30px;
@@ -499,13 +523,6 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
-.service-card {
-  text-align: center;
-}
-
-.benefit-card {
-  text-align: left;
-}
 
 .service-icon,
 .benefit-icon {
@@ -515,32 +532,24 @@ body {
   color: white;
   border-radius: 50%;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  align-items: start;
+  justify-content: start;
   margin: 0 auto 20px;
   font-size: 1.5rem;
   font-weight: 600;
 }
 
-.benefit-number {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-right: 15px;
-}
-
 .benefit-header {
   display: flex;
-  align-items: center;
-  gap: 15px;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 10px;
   margin-bottom: 15px;
 }
 
-.benefit-icon {
-  margin: 0;
-  flex-shrink: 0;
-  background: #2d3748;
-  padding: 2rem;
-}
+
+
 
 .service-card h3,
 .benefit-card h3 {
@@ -689,4 +698,3 @@ section {
   margin: 0 auto;
   line-height: 1.6;
 }
-

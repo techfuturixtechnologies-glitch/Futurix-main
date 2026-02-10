@@ -89,7 +89,7 @@ const CareersPage = () => {
             <section className="benefits-section">
                 <div className="container">
                     <h2>Why Join Futurix Technologies?</h2>
-                    <div className="benefits-grid">
+                    <div className="benefits-grid-careers">
                         <div className="benefit-card">
                             <div className="benefit-icon">🤝</div>
                             <h3>Collaborative Environment</h3>

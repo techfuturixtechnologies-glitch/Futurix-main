@@ -164,7 +164,7 @@
     text-align: center;
 }
 
-.benefits-grid {
+.benefits-grid-careers {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
@@ -468,7 +468,7 @@
         font-size: 2rem;
     }
 
-    .benefits-grid,
+    .benefits-grid-careers,
     .jobs-grid,
     .application-process {
         grid-template-columns: 1fr;

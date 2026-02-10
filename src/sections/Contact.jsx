@@ -169,7 +169,7 @@ const ContactForm = () => {
             <div className="contact-container">
                 <div className="contact-header">
                     <h2 className="section-title">Get In Touch</h2>
-                    <p className="section-subtitle">
+                    <p className="section-subtitle" style={{color:"white"}}>
                         Have a project in mind? Let's discuss how we can bring your ideas to life.
                     </p>
                 </div>

@@ -4,9 +4,9 @@
 .top-strip {
   background: linear-gradient(90deg,
       #b40d0d 0%,
-      #e44b6f 25%,
-      #9b6bb3 55%,
-      #325aa4 100%);
+      #00507e 25%,
+      hsl(218, 96%, 48%) 55%,
+      #00b6d6 100%);
   ;
   color: #ffffff;
   height: 36px;
@@ -65,8 +65,8 @@
 }
 
 .nav-logo .logo {
-  width: 100px !important;
-  height: 50% !important;
+  width: 130px !important;
+  height: 40% !important;
   object-fit: contain;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);

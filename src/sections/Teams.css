@@ -86,10 +86,10 @@
     align-items: center;
     border-radius: 100%;
     background: linear-gradient(20deg,
-            #660000 10%,
+            #73e8ff 10%,
             #fff 30%,
-            #0068d6 55%,
-            #fe6202 90%);
+            #0084ff 55%,
+            #00055a 90%);
     ;
     height: 32vh;
     width: 32vh;
@@ -203,10 +203,10 @@
         align-items: center;
         border-radius: 100%;
         background: linear-gradient(20deg,
-                #660000 10%,
+                #73e8ff 10%,
                 #fff 30%,
-                #0068d6 55%,
-                #fe6202 90%);
+                #0084ff 55%,
+                #00055a 90%);
         ;
         height: 105px;
         width: 105px;

@@ -32,7 +32,28 @@ const Navbar = () => {
       navigate('/careers');
       // Already on home page, use the existing scrollToSection function
       scrollToSection(sectionId);
-    } else {
+    }
+    else if (sectionId === 'about') {
+      navigate('/about');
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    }
+    else if (sectionId === 'teams') {
+      navigate('/team');
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    }
+    else if (sectionId === 'contact') {
+      navigate('/contact');
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    }
+    else if (sectionId === 'services') {
+      navigate('/services');
+      // Already on home page, use the existing scrollToSection function
+      scrollToSection(sectionId);
+    }
+    else {
       // On other pages, navigate to home with scroll target in state
       navigate('/', { state: { scrollTo: sectionId } });
     }
@@ -103,7 +124,7 @@ const Navbar = () => {
               src="/images/logofuturix.png"
               alt="Futurix Technologies Logo"
               className="logo"
-              style={{height:"10%", width: "10"}}
+              style={{ height: "10%", width: "10" }}
             />
           </div>
 

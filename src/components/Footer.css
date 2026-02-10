@@ -1,6 +1,6 @@
 /* src/components/Footer.css */
 .footer {
-  background: linear-gradient(135deg, #500000 0%, #000000 50%, #210000 100%);
+  background: linear-gradient(170deg, #001e30 0%, #0b0256 50%, #003b50 100%);
   color: white;
   padding: 3rem 0 1rem;
   margin-top: 4rem;
@@ -57,19 +57,10 @@
   line-height: 1.2;
 }
 
-.futurix {
-  color: #4299e1;
-  font-weight: 800;
-}
 
-.technologies {
-  color: #cbd5e0;
-  font-weight: 600;
-  font-size: 1.1rem;
-}
 
 .company-description {
-  color: #a0aec0;
+  color: #ffffff;
   line-height: 1.6;
   font-size: 1rem;
   max-width: 100%;
@@ -88,9 +79,9 @@
   justify-content: center;
   width: 40px;
   height: 40px;
-  background: #4a5568;
+  background: #ffffff;
   border-radius: 50%;
-  color: white;
+  color: rgb(187, 0, 0);
   text-decoration: none;
   transition: all 0.3s ease;
 }
@@ -105,11 +96,12 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
+  
 }
 
 .footer-section h4 {
-  margin-bottom: 1.5rem;
-  color: #63b3ed;
+  margin-bottom: 1rem;
+  color: rgb(199, 25, 12);
   font-size: 1.1rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -124,12 +116,13 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  
 }
 
 .footer-links ul li button {
   background: none;
   border: none;
-  color: #cbd5e0;
+  color: #fff;
   cursor: pointer;
   text-align: left;
   padding: 0;
@@ -137,12 +130,16 @@
   transition: all 0.3s ease;
   position: relative;
   padding-left: 0;
+
 }
 
 .footer-links ul li button:hover {
-  color: white;
+
+  color: #fff;
   transform: translateX(5px);
+  
 }
+
 
 .footer-links ul li button::before {
   content: '→';
@@ -162,15 +159,17 @@
   position: relative;
   padding-left: 20px;
   margin-bottom: 0.75rem;
-  color: #cbd5e0;
+  color: #fff;
   line-height: 1.5;
+  font-weight: 50;
+  font-size: 15px;
 }
 
 .footer-services .bullet-point::before {
   content: "•";
   position: absolute;
   left: 0;
-  color: #4299e1;
+  color: rgb(199, 25, 12);
   font-size: 1.5em;
   top: -2px;
 }
@@ -179,7 +178,8 @@
 .footer-contact {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  font-weight: 300;
+
 }
 
 .contact-info {
@@ -196,7 +196,7 @@
 
 .contact-label {
   color: #63b3ed;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 0.9rem;
 }
 

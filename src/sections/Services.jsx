@@ -1,8 +1,41 @@
 // src/sections/Services.jsx
 import React from 'react';
 import '../index.css';
+import { useNavigate } from 'react-router-dom';
+import {
+    FaServer,
+    FaShieldAlt,
+    FaCloud,
+    FaCode,
+    FaHeadset,
+    FaUsers,
+    FaUserTie,
+    FaHandshake,
+    FaCogs,
+    FaLifeRing
+} from 'react-icons/fa';
+
 
 const Services = () => {
+    const navigate = useNavigate();
+
+    const handleNavigationWithScroll = (sectionId) => {
+        // Close mobile menu if open
+
+        if (location.pathname === '/') {
+            // Already on home page, use the existing scrollToSection function
+            scrollToSection(sectionId);
+        }
+        if (sectionId == 'contact') {
+            navigate('/contact')
+            // Already on home page, use the existing scrollToSection function
+            scrollToSection(sectionId);
+        }
+        else {
+            // On other pages, navigate to home with scroll target in state
+            navigate('/', { state: { scrollTo: sectionId } });
+        }
+    };
 
     const scrollToSection = (id) => {
         const element = document.getElementById(id);
@@ -15,48 +48,59 @@ const Services = () => {
     const services = [
         {
             title: 'IT Infrastructure Solutions',
-            description: 'Design, deployment, and management of resilient IT infrastructure that supports business continuity, scalability, and operational efficiency.'
+            description: 'Design, deployment, and management of resilient IT infrastructure that supports business continuity, scalability, and operational efficiency.',
+            icon: <FaServer size={26} />
         },
         {
             title: 'Network & Cybersecurity Solutions',
-            description: 'Comprehensive networking and security services including firewalls, endpoint protection, access control, and data security to safeguard critical business assets.'
+            description: 'Comprehensive networking and security services including firewalls, endpoint protection, access control, and data security to safeguard critical business assets.',
+            icon: <FaShieldAlt size={26} />
         },
         {
             title: 'Cloud & Business Email Solutions',
-            description: 'Secure cloud services and professional business email solutions enabling collaboration, flexibility, and seamless communication.'
+            description: 'Secure cloud services and professional business email solutions enabling collaboration, flexibility, and seamless communication.',
+            icon: <FaCloud size={26} />
         },
         {
             title: 'Customized Application Development',
-            description: 'Development of tailor-made web and business applications aligned with specific operational workflows and organizational objectives.'
+            description: 'Development of tailor-made web and business applications aligned with specific operational workflows and organizational objectives.',
+            icon: <FaCode size={26} />
         },
         {
             title: 'IT Support & Managed Services (AMC)',
-            description: 'Proactive IT support, maintenance, and managed services ensuring uninterrupted operations and optimized system performance.'
+            description: 'Proactive IT support, maintenance, and managed services ensuring uninterrupted operations and optimized system performance.',
+            icon: <FaHeadset size={26} />
         }
     ];
 
     const whyWorkWithUs = [
         {
             title: 'People-Driven Approach',
-            description: 'We believe technology succeeds when it is backed by the right people. Our team is approachable, responsive, and committed to understanding client needs in depth.'
+            description: 'We believe technology succeeds when it is backed by the right people. Our team is approachable, responsive, and committed to understanding client needs in depth.',
+            icon: <FaUsers size={26} />
         },
         {
             title: 'Experience & Expertise',
-            description: 'With strong leadership and hands-on technical expertise, we bring industry best practices and proven methodologies to every project.'
+            description: 'With strong leadership and hands-on technical expertise, we bring industry best practices and proven methodologies to every project.',
+            icon: <FaUserTie size={26} />
         },
         {
             title: 'Trust & Transparency',
-            description: 'We value long-term relationships built on honesty, clear communication, and transparent pricing and processes.'
+            description: 'We value long-term relationships built on honesty, clear communication, and transparent pricing and processes.',
+            icon: <FaHandshake size={26} />
         },
         {
             title: 'Customized Solutions',
-            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored to meet specific business requirements and operational goals.'
+            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored to meet specific business requirements and operational goals.',
+            icon: <FaCogs size={26} />
         },
         {
             title: 'Reliable Support',
-            description: 'From implementation to ongoing support, our team remains engaged to ensure continuity, security, and performance.'
+            description: 'From implementation to ongoing support, our team remains engaged to ensure continuity, security, and performance.',
+            icon: <FaLifeRing size={26} />
         }
     ];
+
 
     return (
         <div className="services-page" id='services'>
@@ -74,10 +118,11 @@ const Services = () => {
                     <div className="services-grid">
                         {services.map((service, index) => (
                             <div key={index} className="service-card">
-                                <div className='benefit-header' style={{ display: "flex", justifyContent: "flex-start", alignItems: "center", gap: "15px" }}>
-                                    <div className="benefit-icon" style={{ marginBottom: "0" }}>
-                                        <span className="benefit-number">0{index + 1}</span>
-                                    </div>
+                                <div className='benefit-header' >
+                                    <span className="benefit-illustration">
+                                        {service.icon}
+                                    </span>
+
                                     <div style={{ textAlign: "left", fontFamily: "monospace", fontSize: "1rem" }} >{service.title}</div>
                                     <div />
                                 </div>
@@ -97,11 +142,13 @@ const Services = () => {
                     </div>
                     <div className="benefits-grid">
                         {whyWorkWithUs.map((benefit, index) => (
-                            <div key={index} className="benefit-card">
-                                <div className="benefit-header" style={{ display: "flex", justifyContent: "flex-start", alignItems: "center" }}>
-                                    <div className="benefit-icon " style={{ marginBottom: "0" }}>
-                                        <span className="benefit-number">0{index + 1}</span>
-                                    </div>
+                            <div key={index} className="service-card">
+                                <div className="benefit-header" >
+
+                                    <span className="benefit-illustration">
+                                        {benefit.icon}
+                                    </span>
+
                                     <div style={{ textAlign: "left", fontFamily: "monospace", fontSize: "1rem" }} >{benefit.title}</div>
                                 </div>
                                 <p style={{ textAlign: "left" }}>{benefit.description}</p>
@@ -112,15 +159,17 @@ const Services = () => {
             </section>
 
             {/* CTA Section */}
-            <section className="services-cta">
+            {/* <section className="services-cta">
                 <div className="container">
                     <h2>Ready to Transform Your IT Infrastructure?</h2>
                     <p>Contact us today to discuss how our services can support your business goals.</p>
-                    <button className="cta-button" onClick={() => scrollToSection("contact")}>
+                    <button className="cta-button" onClick={() => handleNavigationWithScroll('contact')
+
+                    }>
                         Get In Touch
                     </button>
                 </div>
-            </section >
+            </section > */}
         </div >
     );
 };
