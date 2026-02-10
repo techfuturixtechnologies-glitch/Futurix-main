@@ -15,6 +15,15 @@ import {
     FaLifeRing
 } from 'react-icons/fa';
 
+import {
+    InfrastructureIcon,
+    SecurityIcon,
+    CloudIcon,
+    CodeIcon,
+    SupportIcon
+} from "../components/ServicesIcons";
+
+
 
 const Services = () => {
     const navigate = useNavigate();
@@ -45,33 +54,40 @@ const Services = () => {
         setIsMenuOpen(false);
     };
 
+
     const services = [
         {
-            title: 'IT Infrastructure Solutions',
-            description: 'Design, deployment, and management of resilient IT infrastructure that supports business continuity, scalability, and operational efficiency.',
-            icon: <FaServer size={26} />
+            title: "IT Infrastructure Solutions",
+            description:
+                "Design, deployment, and management of resilient IT infrastructure that supports business continuity, scalability, and operational efficiency.",
+            icon: <InfrastructureIcon />
         },
         {
-            title: 'Network & Cybersecurity Solutions',
-            description: 'Comprehensive networking and security services including firewalls, endpoint protection, access control, and data security to safeguard critical business assets.',
-            icon: <FaShieldAlt size={26} />
+            title: "Network & Cybersecurity Solutions",
+            description:
+                "Comprehensive networking and security services including firewalls, endpoint protection, access control, and data security to safeguard critical business assets.",
+            icon: <SecurityIcon />
         },
         {
-            title: 'Cloud & Business Email Solutions',
-            description: 'Secure cloud services and professional business email solutions enabling collaboration, flexibility, and seamless communication.',
-            icon: <FaCloud size={26} />
+            title: "Cloud & Business Email Solutions",
+            description:
+                "Secure cloud services and professional business email solutions enabling collaboration, flexibility, and seamless communication.",
+            icon: <CloudIcon />
         },
         {
-            title: 'Customized Application Development',
-            description: 'Development of tailor-made web and business applications aligned with specific operational workflows and organizational objectives.',
-            icon: <FaCode size={26} />
+            title: "Customized Application Development",
+            description:
+                "Development of tailor-made web and business applications aligned with specific operational workflows and organizational objectives.",
+            icon: <CodeIcon />
         },
         {
-            title: 'IT Support & Managed Services (AMC)',
-            description: 'Proactive IT support, maintenance, and managed services ensuring uninterrupted operations and optimized system performance.',
-            icon: <FaHeadset size={26} />
+            title: "IT Support & Managed Services (AMC)",
+            description:
+                "Proactive IT support, maintenance, and managed services ensuring uninterrupted operations and optimized system performance.",
+            icon: <SupportIcon />
         }
     ];
+
 
     const whyWorkWithUs = [
         {
