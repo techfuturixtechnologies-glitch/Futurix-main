@@ -119,7 +119,7 @@ const Navbar = () => {
       {/* 🔹 MAIN NAVBAR */}
       <nav className="navbar">
         <div className="nav-container">
-          <div className="nav-logo">
+          <div className="nav-logo" onClick={() => handleNavigationWithScroll('home')}>
             <img
               src="/images/logofuturix.png"
               alt="Futurix Technologies Logo"
@@ -148,7 +148,7 @@ const Navbar = () => {
 
 
         </div>
-      </nav>
+      </nav >
     </>
   );
 };

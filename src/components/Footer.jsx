@@ -69,7 +69,7 @@ const Footer = () => {
                 <div className="footer-content">
                     {/* Logo and Description */}
                     <div className="footer-section footer-logo-section">
-                        <div className="footer-logo">
+                        <div className="footer-logo" onClick={() => handleNavigationWithScroll('home')}>
                             <img
                                 src="/images/logofuturix.png"
                                 alt="Futurix Technologies Logo"
