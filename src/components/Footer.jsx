@@ -1,15 +1,12 @@
 // src/components/Footer.jsx
 import React, { useRef, useState } from 'react';
 import './Footer.css';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { FaEnvelope, FaFacebookF, FaInstagram, FaLinkedinIn, FaLocationDot, FaWhatsapp, FaXTwitter } from 'react-icons/fa6';
 
 const Footer = () => {
     const navigate = useNavigate();
-    const location = useLocation();
-    const navMenuRef = useRef(null);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-
 
 
     const handleNavigationWithScroll = (sectionId) => {
@@ -69,23 +66,6 @@ const Footer = () => {
         setIsMenuOpen(false);
     };
 
-
-    // Handle "Join Our Team" navigation separately since it goes to a different page
-    const handleJoinTeam = () => {
-        if (isMenuOpen) {
-            setIsMenuOpen(false);
-        }
-        navigate('/careers');
-    };
-
-    // Handle "About" page navigation
-    const handleAbout = () => {
-        if (isMenuOpen) {
-            setIsMenuOpen(false);
-        }
-        navigate('/about');
-    };
-
     return (
         <footer className="footer" id="footer">
             <div className="container">
@@ -125,7 +105,7 @@ const Footer = () => {
                     <div className="footer-links-container">
                         <div className="footer-section footer-links">
                             <h4>Quick Links</h4>
-                            <ul ref={navMenuRef} className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
+                            <ul  >
                                 <li><button onClick={() => handleNavigationWithScroll('home')}>Home</button></li>
                                 <li><button onClick={() => handleNavigationWithScroll('about')}>About</button></li>
                                 <li><button onClick={() => handleNavigationWithScroll('services')}>Services</button></li>
