@@ -103,28 +103,28 @@ const Services = () => {
     const whyWorkWithUs = [
         {
             title: 'People-Driven Approach',
-            description: 'We believe technology succeeds when it is backed by the right people...',
+            description: 'We believe technology succeeds when it is backed by the right people. Our team is approachable, responsive, and committed to understanding client needs in depth.',
             icon: <PeopleIcon />
         },
         {
             title: 'Experience & Expertise',
-            description: 'With strong leadership and hands-on technical expertise...',
+            description: 'With strong leadership and hands-on technical expertise, we bring industry best practices and proven methodologies to every project.',
             icon: <ExpertiseIcon />
         },
         {
             title: 'Trust & Transparency',
-            description: 'We value long-term relationships built on honesty and clear communication...',
+            description: 'We value long-term relationships built on honesty, clear communication, and transparent pricing and processes.',
             icon: <TrustIcon />
         },
         {
             title: 'Customized Solutions',
-            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored...',
+            description: 'We do not follow a one-size-fits-all approach. Every solution is tailored to meet specific business requirements and operational goals.',
             icon: <CustomizedIcon />
         },
         {
             title: 'Reliable Support',
-            description: 'From implementation to ongoing support, our team remains engaged...',
-            icon: <SupportIcon /> // The one we built in the previous step
+            description: 'From implementation to ongoing support, our team remains engaged to ensure continuity, security, and performance.',
+            icon: <SupportIcon /> 
         }
     ];
 
@@ -149,10 +149,10 @@ const Services = () => {
                                         {service.icon}
                                     </span>
 
-                                    <div style={{ textAlign: "left", fontFamily: "monospace", fontSize: "1rem" }} >{service.title}</div>
+                                    <div style={{ textAlign: "left", fontWeight: "bold", fontSize: "1.3rem" }} >{service.title}</div>
                                     <div />
                                 </div>
-                                <p style={{ textAlign: "left" }}>{service.description}</p>
+                                <p style={{ textAlign: "justify" }}>{service.description}</p>
                             </div>
                         ))}
                     </div>
@@ -175,9 +175,9 @@ const Services = () => {
                                         {benefit.icon}
                                     </span>
 
-                                    <div style={{ textAlign: "left", fontFamily: "monospace", fontSize: "1rem" }} >{benefit.title}</div>
+                                    <div style={{ textAlign: "left", fontWeight: "bold", fontSize: "1.3rem" }} >{benefit.title}</div>
                                 </div>
-                                <p style={{ textAlign: "left" }}>{benefit.description}</p>
+                                <p style={{ textAlign: "justify" }}>{benefit.description}</p>
                             </div>
                         ))}
                     </div>

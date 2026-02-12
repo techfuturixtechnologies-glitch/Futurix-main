@@ -10,11 +10,11 @@
   right: 0;
   top: 50%;
   transform: translateY(-50%);
-  width: 50px;
+  width: 45px;
   padding: 15px 0;
   background: linear-gradient(180deg,
       #b40d0d 0%,
-      #00507e 25%,
+      #00507e 35%,
       hsl(218, 96%, 48%) 55%,
       #00b6d6 100%);
   display: flex;
