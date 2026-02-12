@@ -1,40 +1,60 @@
 /* =========================
    TOP SOCIAL STRIP
 ========================= */
+/* =========================
+   RIGHT VERTICAL SOCIAL STRIP
+========================= */
+
 .top-strip {
-  background: linear-gradient(90deg,
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  padding: 15px 0;
+  background: linear-gradient(180deg,
       #b40d0d 0%,
       #00507e 25%,
       hsl(218, 96%, 48%) 55%,
       #00b6d6 100%);
-  ;
-  color: #ffffff;
-  height: 36px;
-  padding: 0 20px;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  font-size: 18px;
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 1100;
+  gap: 20px;
+  border-radius: 12px 0 0 12px;
+  z-index: 1200;
 }
 
-.top-strip-left,
+
+/* .top-strip-left,
 .top-strip-right {
   display: flex;
   align-items: center;
   gap: 14px;
+} */
+
+.top-strip-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-strip-right {
+  display: none;
+  /* Hide welcome text + call now */
 }
 
 .top-strip-left svg {
+  font-size: 20px;
+  color: white;
   cursor: pointer;
-  transition: opacity 0.3s;
+  transition: all 0.3s ease;
 }
 
 .top-strip-left svg:hover {
-  opacity: 0.7;
+  transform: scale(1.2);
+  opacity: 0.8;
 }
 
 .lang-btn {
@@ -79,7 +99,6 @@
 .navbar {
   background: #ffffff;
   position: fixed;
-  top: 36px;
   /* BELOW TOP STRIP */
   width: 100%;
   z-index: 1000;
@@ -291,10 +310,6 @@
 @media (max-width: 768px) {
   .top-strip {
     display: none;
-  }
-
-  .navbar {
-    top: 0;
   }
 
   .menu-toggle {

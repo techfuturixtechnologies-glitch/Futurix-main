@@ -106,8 +106,7 @@ const Navbar = () => {
 
   return (
     <>
-      {/* 🔹 TOP SOCIAL STRIP */}
-      <div className="top-strip">
+     <div className="top-strip">
         <div className="top-strip-left">
           <FaLocationDot />
           <FaEnvelope />
@@ -123,7 +122,6 @@ const Navbar = () => {
           <button className="lang-btn">Call Now</button>
         </div>
       </div>
-
       {/* 🔹 MAIN NAVBAR */}
       <nav className="navbar">
         <div className="nav-container">
