@@ -54,43 +54,8 @@ const Home = () => {
 
     return (
         <section id="home" className="home-section">
-            {/* Background Carousel */}
-            <div className="carousel-container">
-                {slides.map((slide, index) => (
-                    <div
-                        key={index}
-                        className={`carousel-slide ${index === currentSlide ? 'active' : ''}`}
-                        style={{
-                            backgroundImage: `url(${slide})`,
-                        }}
-                    />
-                ))}
 
-                {/* Overlay for better text readability */}
-                <div className="carousel-overlay"></div>
 
-                {/* Navigation Arrows */}
-                {/* <button className="carousel-btn prev" onClick={goToPrevSlide}>
-                    <span>&#10094;</span>
-                </button>
-                <button className="carousel-btn next" onClick={goToNextSlide}>
-                    <span>&#10095;</span>
-                </button> */}
-
-                {/* Dots Indicator */}
-                {/* <div className="carousel-dots">
-                    {slides.map((_, index) => (
-                        <button
-                            key={index}
-                            className={`dot ${index === currentSlide ? 'active' : ''}`}
-                            onClick={() => goToSlide(index)}
-                            aria-label={`Go to slide ${index + 1}`}
-                        />
-                    ))}
-                </div> */}
-            </div>
-
-            {/* Hero Content */}
             <div className="container hero-content-wrapper">
                 {/* Video Background */}
                 <div className="hero-video-container">
@@ -102,16 +67,40 @@ const Home = () => {
                         className="hero-background-video"
                     >
                         <source src="/bgvid.mp4" type="video/mp4" />
-                        {/* Fallback image if video doesn't load */}
-                        {/* <img src="/images/hero-fallback.jpg" alt="Hero Background" /> */}
+
                     </video>
-                    {/* Optional overlay for better text readability */}
-                    {/* <div className="video-overlay"></div> */}
+                    <div className="video-overlay"></div>
                 </div>
 
+
                 <div className="hero-content">
-                    <div className='hero-content-title'>Enabling Business Growth Through Secure and Intelligent Technology Solutions</div>
-                    <p className="tagline">Your Trusted Technology Partner</p>
+                    <div className="company-brand">
+                        <h1 className="company-name">
+                            <span className="span1">
+                                {'FUTURIX'.split('').map((letter, index) => (
+                                    <span key={index} style={{ animationDelay: `${index * 0.05}s` }}>
+                                        {letter}
+                                    </span>
+                                ))}
+                            </span>
+                            <span className="span2">
+                                {'TCHNOLOGIES'.split('').map((letter, index) => (
+                                    <span key={index} style={{ animationDelay: `${index * 0.03}s` }}>
+                                        {letter}
+                                    </span>
+                                ))}
+                            </span>
+                        </h1>
+                        <div className="brand-underline"></div>
+                    </div>
+
+                    <h2 className="hero-content-title">
+                        Enabling Business Growth Through Secure and Intelligent Technology Solutions
+                    </h2>
+
+                    <p className="tagline">
+                        Your Trusted Technology Partner
+                    </p>
 
                     <div className="cta-buttons">
                         <button
@@ -128,6 +117,7 @@ const Home = () => {
                         </button>
                     </div>
                 </div>
+
             </div>
         </section>
     );

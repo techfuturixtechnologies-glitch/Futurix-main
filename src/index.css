@@ -73,6 +73,7 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
+  border-radius: 20px;
   background: linear-gradient(to bottom,
       rgba(0, 0, 0, 0.8) 0%,
       rgba(0, 0, 0, 0.6) 50%,
@@ -101,103 +102,285 @@ p {
   padding: 0 2rem;
 }
 
+/* HERO CONTENT */
 .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  text-align: center;
+  color: #ffffff;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+/* Company Name */
+
+/* Modern Company Brand Styling */
+.company-brand {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.company-name {
+
+  font-size: 5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   justify-content: center;
-  align-items: start;
-  width: 100%;
-  text-align: left;
-  padding: 2rem;
-  margin: 0% !important;
-  max-width: 1200px;
-  margin: 0 auto !important;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  cursor: default;
+  width: max-content;
 }
 
-.hero-content-title {
-  display: flex;
-  justify-content: start;
-  align-items: start;
-  text-align: left;
-  font-size: 4.5rem;
+.company-name .span1 {
+  color: #ff2020;
   font-weight: 700;
-  line-height: 1.2;
-  /* margin-bottom: em; */
-  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
-  animation: fadeInUp 1s ease-out;
-  color: rgb(255, 255, 255);
-  z-index: 10001;
-  margin-top: 10%;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 0 rgba(255, 32, 32, 0);
 }
 
-.tagline {
-  text-align: left;
-  font-size: 2rem;
-  color: #e1f2ff;
+/* Hover Effect 1: Glow & Scale */
+.company-name .span1:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 20px rgba(255, 32, 32, 0.5);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect 2: Underline Animation */
+.company-name .span1::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #ff2020;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s ease;
+  box-shadow: 0 0 10px rgba(255, 32, 32, 0.5);
+}
+
+.company-name .span1:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Hover Effect 3: Pulse Animation */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 32, 32, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 32, 32, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 32, 32, 0);
+  }
+}
+
+.company-name .span1:active {
+  animation: pulse 0.8s ease;
+}
+
+/* Hover Effect 4: 3D Tilt Effect */
+.company-name .span1:hover {
+  transform: perspective(400px) rotateX(5deg) rotateY(5deg) scale(1.1);
+}
+
+/* Hover Effect 5: Gradient Text (Alternative) */
+.company-name .span1.gradient-hover {
+  background: linear-gradient(45deg, #ff2020, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: all 0.3s ease;
+}
+
+/* Company Name Suffix Styling */
+.company-name .span2 {
+  color: white;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.company-name .span2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s ease;
+}
+
+.company-brand:hover .span2::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Hover Effect for Span2 */
+.company-name .span2:hover {
+  transform: translateY(-3px);
+  text-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Combined Hover Effect for Both Spans */
+.company-name:hover .span1,
+.company-name:hover .span2 {
+  animation: subtleWave 0.5s ease;
+}
+
+@keyframes subtleWave {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(-5px);
+  }
+
+  75% {
+    transform: translateY(3px);
+  }
+}
+
+/* Letter by Letter Hover Effect */
+.company-name .span1 span,
+.company-name .span2 span {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.company-name .span1:hover span,
+.company-name .span2:hover span {
+  animation: bounceLetter 0.5s ease forwards;
+}
+
+@keyframes bounceLetter {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Glitch Effect on Hover */
+.company-name .span1:hover {
+  animation: glitch 0.3s ease infinite;
+}
+
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+    text-shadow: 0 0 0 rgba(255, 32, 32, 0);
+  }
+
+  20% {
+    transform: translate(-2px, 2px);
+    text-shadow: -2px 0 0 rgba(0, 255, 255, 0.3), 2px 0 0 rgba(255, 0, 0, 0.3);
+  }
+
+  40% {
+    transform: translate(2px, -2px);
+    text-shadow: 2px 0 0 rgba(0, 255, 255, 0.3), -2px 0 0 rgba(255, 0, 0, 0.3);
+  }
+
+  60% {
+    transform: translate(-1px, 1px);
+    text-shadow: -1px 0 0 rgba(0, 255, 255, 0.3), 1px 0 0 rgba(255, 0, 0, 0.3);
+  }
+
+  80% {
+    transform: translate(1px, -1px);
+    text-shadow: 1px 0 0 rgba(0, 255, 255, 0.3), -1px 0 0 rgba(255, 0, 0, 0.3);
+  }
+
+  100% {
+    transform: translate(0);
+    text-shadow: 0 0 0 rgba(255, 32, 32, 0);
+  }
+}
+
+
+/* Main Tagline */
+.hero-content-title {
+  font-size: 2.2rem;
   font-weight: 400;
-  animation: fadeInUp 1s ease-out 0.2s both;
-  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
-  z-index: 100;
-  margin-bottom: 3%;
-}
-
-.intro {
-  font-size: 1.125rem;
+  /* max-width: 750px; */
+  margin: 0 auto 15px auto;
   line-height: 1.6;
-  margin-bottom: 2.5rem;
-  max-width: 700px;
-  opacity: 0.95;
-  animation: fadeInUp 1s ease-out 0.4s both;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  color: #59afff;
 }
 
-/* CTA Buttons */
+/* Secondary Tagline */
+.tagline {
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.9;
+  margin-bottom: 30px;
+  color: #e0f5ff;
+}
+
+/* Buttons */
 .cta-buttons {
   display: flex;
-  justify-content: start;
-  align-items: start;
-  width: 100%;
-  gap: 1.5rem;
-  animation: fadeInUp 1s ease-out 0.6s both;
-}
-
-.btn-primary,
-.btn-secondary {
-  padding: 15px 35px;
-  font-size: 1.125rem;
-  font-weight: 600;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  min-width: 160px;
-  text-shadow: none;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 .btn-primary {
-  background: #4299e1;
+  background: linear-gradient(135deg, #0070d2, #00c3cc);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
   color: white;
-  box-shadow: 0 4px 15px rgba(66, 153, 225, 0.3);
+  cursor: pointer;
+  transition: 0.3s ease;
 }
 
 .btn-primary:hover {
-  background: #3182ce;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(66, 153, 225, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 195, 204, 0.4);
 }
 
 .btn-secondary {
   background: transparent;
+  border: 2px solid #ffffff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
   color: white;
-  border: 2px solid white;
-  backdrop-filter: blur(5px);
-  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: 0.3s ease;
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.2);
-  transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+  background: white;
+  color: #003e74;
 }
 
 /* Animations */
@@ -213,90 +396,8 @@ p {
   }
 }
 
-/* Responsive Design */
-@media (max-width: 1024px) {
-  .hero-content-title {
-    font-size: 3.5rem;
-    z-index: 10001;
-  }
-}
 
-@media (max-width: 768px) {
-  .home-section {
-    height: auto;
-    min-height: 100vh;
-    /* padding-top: 80px; */
-    /* For fixed navbar */
-  }
 
-  /* Optional: Disable video on mobile for performance */
-  .hero-background-video {
-    height: 80vh;
-    /* display: none; */
-  }
-
-  .video-background-container {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  }
-
-  .video-overlay {
-    background: rgba(0, 0, 0, 0.6);
-  }
-
-  .hero-content-wrapper {
-    padding: 0 1rem;
-  }
-
-  .hero-content {
-    text-align: center;
-    padding: 1rem;
-    align-items: center;
-  }
-
-  .hero-content-title {
-    text-align: center;
-    color: #fff;
-    font-size: 2.5rem;
-    z-index: 1001;
-  }
-
-  .tagline {
-    font-size: 1.25rem;
-    text-align: center;
-  }
-
-  .intro {
-    font-size: 1rem;
-    text-align: center;
-  }
-
-  .cta-buttons {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    width: 100%;
-    max-width: 300px;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-content-title {
-    font-size: 2rem;
-  }
-
-  .tagline {
-    font-size: 1.1rem;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    padding: 12px 25px;
-    font-size: 1rem;
-  }
-}
 
 /* Optional: Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
@@ -540,68 +641,6 @@ p {
   background: #3182ce;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-  .services-hero h1 {
-    font-size: 2.5rem;
-  }
-
-  .hero-subtitle {
-    font-size: 1.125rem;
-    padding: 0 20px;
-  }
-
-  .section-header h2 {
-    font-size: 2rem;
-  }
-
-  .services-grid,
-  .benefits-grid {
-    grid-template-columns: 1fr;
-    padding: 0 20px;
-  }
-
-  .service-card,
-  .benefit-card {
-    padding: 25px;
-  }
-
-  .services-cta h2 {
-    font-size: 2rem;
-    padding: 0 20px;
-  }
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .hero-content h1 {
-    font-size: 2rem;
-  }
-
-  .tagline {
-    font-size: 1.2rem;
-  }
-
-  .intro {
-    font-size: 1rem;
-  }
-
-  .about-section h2,
-  .services-section h2 {
-    font-size: 2rem;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    padding: 0.8rem 1.5rem;
-    font-size: 1rem;
-  }
-
-  .container {
-    padding: 0 1rem;
-  }
-}
-
 /* Add smooth scrolling */
 html {
   scroll-behavior: smooth;
@@ -638,4 +677,125 @@ section {
   max-width: 800px;
   margin: 0 auto;
   line-height: 1.6;
+}
+
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Large Screens (1400px and below) */
+@media (max-width: 1400px) {
+  .company-name {
+    font-size: 3rem;
+  }
+
+  .hero-content-title {
+    font-size: 1.4rem;
+  }
+}
+
+
+/* Laptops (1200px and below) */
+@media (max-width: 1200px) {
+  .company-name {
+    font-size: 2.8rem;
+  }
+
+  .hero-content-title {
+    font-size: 1.3rem;
+  }
+}
+
+
+/* Tablets (992px and below) */
+@media (max-width: 992px) {
+  .company-name {
+    font-size: 2.4rem;
+  }
+
+  .hero-content-title {
+    font-size: 1.2rem;
+    padding: 0 20px;
+  }
+
+  .tagline {
+    font-size: 1rem;
+    letter-spacing: 1.5px;
+  }
+
+  .cta-buttons {
+    gap: 15px;
+  }
+}
+
+
+/* Small Tablets / Large Mobiles (768px and below) */
+@media (max-width: 768px) {
+
+  /* Video Overlay for better text readability */
+  .video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 110%;
+    border-radius: 10px;
+
+    background: linear-gradient(to bottom,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.6) 50%,
+        rgba(0, 0, 0, 0.8) 100%);
+    z-index: 2;
+  }
+
+
+  .company-brand {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+  }
+
+  .company-name {
+    font-size: 2.7rem !important;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+
+
+  }
+
+  .hero-content {
+    padding: 0 20px;
+  }
+
+  .company-name .span1:hover,
+  .company-name .span2:hover {
+    transform: none;
+    animation: none;
+  }
+
+  .company-name .span1:active {
+    transform: scale(0.95);
+  }
+
+  .hero-content-title {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    width:100%;
+    padding: 0%;
+  }
+
+  .tagline {
+    font-size: 0.65rem;
+    margin-bottom: 25px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
 }
