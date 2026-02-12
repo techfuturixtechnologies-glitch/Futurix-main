@@ -84,11 +84,12 @@ const Home = () => {
                                 ))}
                             </span>
                             <span className="span2">
-                                {'TCHNOLOGIES'.split('').map((letter, index) => (
+                                {'TECHNOLOGIES'.split('').map((letter, index) => (
                                     <span key={index} style={{ animationDelay: `${index * 0.03}s` }}>
                                         {letter}
                                     </span>
                                 ))}
+                                <span className="tm-symbol">™</span>
                             </span>
                         </h1>
                         <div className="brand-underline"></div>
