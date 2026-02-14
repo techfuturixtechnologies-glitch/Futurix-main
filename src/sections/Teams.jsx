@@ -7,7 +7,7 @@ const Teams = () => {
     {
       name: "Mr. Sachin Pandey",
       role: "Founder & Technology Lead",
-      image: "/images/team/sachinpandey.jpeg",
+      image: "/images/team/SachinPandey.jpeg",
       alt: "Sachin Pandey - Founder",
       description: "Mr. Sachin Pandey brings over 18 years of comprehensive experience in the IT industry, with strong expertise across technology, cybersecurity, and education.",
       details: [
@@ -189,23 +189,27 @@ const Teams = () => {
           <div className="values-grid">
             <div className="value-item">
               <div className="value-icon gradient-icon">
-                <svg viewBox="0 0 100 100" width="64" height="64">
+                <svg viewBox="0 0 120 120" width="96" height="96">
                   <defs>
                     <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#667eea" />
                       <stop offset="100%" stopColor="#764ba2" />
                     </linearGradient>
                   </defs>
-                  <path d="M50,20 A30,30 0 1,1 20,50 A30,30 0 0,1 50,20 Z"
-                    fill="url(#grad1)"
-                    stroke="white"
-                    strokeWidth="2" />
-                  <path d="M35,50 Q50,30 65,50"
-                    stroke="white"
-                    strokeWidth="3"
-                    fill="none" />
-                  <circle cx="40" cy="55" r="5" fill="white" />
-                  <circle cx="60" cy="55" r="5" fill="white" />
+                  <rect x="0" y="0" width="120" height="120" rx="20" ry="20" fill="black" />
+
+                  <g transform="translate(10, 10)">
+                    <path d="M50,20 A30,30 0 1,1 20,50 A30,30 0 0,1 50,20 Z"
+                      fill="url(#grad1)"
+                      stroke="white"
+                      strokeWidth="2" />
+                    <path d="M35,50 Q50,30 65,50"
+                      stroke="white"
+                      strokeWidth="3"
+                      fill="none" />
+                    <circle cx="40" cy="55" r="5" fill="white" />
+                    <circle cx="60" cy="55" r="5" fill="white" />
+                  </g>
                 </svg>
               </div>
               <h4>Customer-First Approach</h4>
@@ -214,27 +218,26 @@ const Teams = () => {
 
             <div className="value-item">
               <div className="value-icon gradient-icon">
-                <svg viewBox="0 0 100 100" width="64" height="64">
+                <svg viewBox="0 0 120 120" width="96" height="96">
                   <defs>
                     <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#10b981" />
                       <stop offset="100%" stopColor="#059669" />
                     </linearGradient>
                   </defs>
-                  <rect x="25" y="25" width="50" height="50" rx="10"
-                    fill="url(#grad2)"
-                    stroke="white"
-                    strokeWidth="2" />
-                  <path d="M35,40 L45,50 L65,30"
-                    stroke="white"
-                    strokeWidth="4"
-                    fill="none"
-                    strokeLinecap="round" />
-                  <path d="M35,60 L45,70 L65,50"
-                    stroke="white"
-                    strokeWidth="4"
-                    fill="none"
-                    strokeLinecap="round" />
+                  <rect x="0" y="0" width="120" height="120" rx="20" ry="20" fill="black" />
+                  <g transform="translate(25, 25)">
+                    <rect x="0" y="0" width="70" height="70" rx="12"
+                      fill="url(#grad2)"
+                      stroke="white"
+                      strokeWidth="2" />
+
+                    <path d="M15,30 L25,50 L55,20"
+                      stroke="white"
+                      strokeWidth="5"
+                      fill="none"
+                      strokeLinecap="round" />
+                  </g>
                 </svg>
               </div>
               <h4>Expert Collaboration</h4>
@@ -243,27 +246,31 @@ const Teams = () => {
 
             <div className="value-item">
               <div className="value-icon gradient-icon">
-                <svg viewBox="0 0 100 100" width="64" height="64">
+                <svg viewBox="0 0 120 120" width="96" height="96">
                   <defs>
                     <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#f59e0b" />
                       <stop offset="100%" stopColor="#d97706" />
                     </linearGradient>
                   </defs>
-                  <circle cx="50" cy="50" r="40"
-                    fill="url(#grad3)"
-                    stroke="white"
-                    strokeWidth="2" />
-                  <path d="M50,20 L50,80 M20,50 L80,50"
-                    stroke="white"
-                    strokeWidth="3" />
-                  <circle cx="50" cy="50" r="15"
-                    stroke="white"
-                    strokeWidth="3"
-                    fill="none" />
-                  <path d="M65,35 L75,25"
-                    stroke="white"
-                    strokeWidth="3" />
+                  <rect x="0" y="0" width="120" height="120" rx="20" ry="20" fill="black" />
+
+                  <g transform="translate(10, 10)">
+                    <circle cx="50" cy="50" r="40"
+                      fill="url(#grad3)"
+                      stroke="white"
+                      strokeWidth="2.5" />
+                    <path d="M50,15 L50,85 M15,50 L85,50"
+                      stroke="white"
+                      strokeWidth="4" />
+                    <circle cx="50" cy="50" r="15"
+                      stroke="white"
+                      strokeWidth="4"
+                      fill="none" />
+                    <path d="M70,40 L80,30"
+                      stroke="white"
+                      strokeWidth="4" />
+                  </g>
                 </svg>
               </div>
               <h4>Proactive Support</h4>
@@ -272,24 +279,28 @@ const Teams = () => {
 
             <div className="value-item">
               <div className="value-icon gradient-icon">
-                <svg viewBox="0 0 100 100" width="64" height="64">
+                <svg viewBox="0 0 120 120" width="96" height="96">
                   <defs>
                     <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#ef4444" />
                       <stop offset="100%" stopColor="#dc2626" />
                     </linearGradient>
                   </defs>
-                  <path d="M50,20 L70,40 L65,70 L35,70 L30,40 Z"
-                    fill="url(#grad4)"
-                    stroke="white"
-                    strokeWidth="2" />
-                  <path d="M50,40 L50,55"
-                    stroke="white"
-                    strokeWidth="3" />
-                  <path d="M45,47.5 L55,47.5"
-                    stroke="white"
-                    strokeWidth="3" />
-                  <circle cx="50" cy="65" r="3" fill="white" />
+                  <rect x="0" y="0" width="120" height="120" rx="20" ry="20" fill="black" />
+
+                  <g transform="translate(10, 15)">
+                    <path d="M50,15 L75,35 L70,70 L30,70 L25,35 Z"
+                      fill="url(#grad4)"
+                      stroke="white"
+                      strokeWidth="2.5" />
+                    <path d="M50,40 L50,58"
+                      stroke="white"
+                      strokeWidth="4" />
+                    <path d="M44,49 L56,49"
+                      stroke="white"
+                      strokeWidth="4" />
+                    <circle cx="50" cy="70" r="4" fill="white" />
+                  </g>
                 </svg>
               </div>
               <h4>Result-Oriented</h4>
