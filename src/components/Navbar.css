@@ -99,6 +99,7 @@
 .navbar {
   background: #ffffff;
   position: fixed;
+  top: 0%;
   /* BELOW TOP STRIP */
   width: 100%;
   z-index: 1000;
@@ -107,7 +108,6 @@
 
 .nav-container {
   max-width: 100%;
-  /* margin: 0 auto; */
   padding: 0.5rem 1rem;
   display: flex;
   justify-content: space-between;

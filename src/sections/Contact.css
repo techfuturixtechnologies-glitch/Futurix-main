@@ -317,9 +317,6 @@
 
 /* Responsive Design */
 @media (max-width: 768px) {
-    .full-width {
-        grid-column: ;
-    }
 
     .contact-section {
         padding: 4rem 1rem;
