@@ -159,7 +159,7 @@
   position: relative;
   padding-left: 20px;
   margin-bottom: 0.75rem;
-  color: #fff;
+  color: #fff!important;
   line-height: 1.5;
   font-weight: 50;
   font-size: 15px;
@@ -325,19 +325,15 @@
     max-width: 100%;
   }
 
-  .newsletter {
-    flex: 1;
-    max-width: 45%;
-    margin-top: 0;
+  .footer-section p{
+    color: #fff;
   }
+  .footer-section .bullet-point{
+    display: flex;
+    justify-content: center;
 
-  .newsletter-form {
-    flex-direction: row;
   }
-
-  .newsletter-input {
-    flex: 1;
-  }
+  
 }
 
 @media (min-width: 1024px) {
@@ -362,14 +358,7 @@
     max-width: 100%;
   }
 
-  .newsletter {
-    max-width: 100%;
-    margin-top: 1rem;
-  }
-
-  .newsletter-form {
-    flex-direction: column;
-  }
+  
 }
 
 @media (min-width: 1280px) {
