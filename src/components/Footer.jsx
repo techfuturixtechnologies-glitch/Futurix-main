@@ -155,11 +155,11 @@ const Footer = () => {
 
                 <div className="footer-bottom">
                     <p>&copy; {new Date().getFullYear()} Futurix Technologies. All rights reserved.</p>
-                    <div className="footer-bottom-links">
+                    {/* <div className="footer-bottom-links">
                         <a href="/privacy-policy">Privacy Policy</a>
                         <a href="/terms-of-service">Terms of Service</a>
                         <a href="/cookies-policy">Cookies Policy</a>
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </footer>
