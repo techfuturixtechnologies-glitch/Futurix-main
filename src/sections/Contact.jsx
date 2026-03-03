@@ -169,7 +169,7 @@ const ContactForm = () => {
             <div className="contact-container">
                 <div className="contact-header">
                     <h2 className="section-title">Get In Touch</h2>
-                    <p className="section-subtitle" style={{color:"white"}}>
+                    <p className="section-subtitle" style={{ color: "white" }}>
                         Have a project in mind? Let's discuss how we can bring your ideas to life.
                     </p>
                 </div>
@@ -210,9 +210,11 @@ const ContactForm = () => {
                             </div>
                             <div className="info-text">
                                 <h3>Visit Us</h3>
-                                <p>1103/1104, One Platinum, Sector 15,
-                                    Above Max Showroom, Belapur – 400614
-                                </p>
+                                FUTURIX TECHNOLOGIES<br />
+                                Office No. 1103/1104, One Platinum
+                                Plot No. 8, Sector 15
+                                CBD Belapur, Navi Mumbai – 400614<br />
+                                Maharashtra, India
                             </div>
                         </div>
                     </div>

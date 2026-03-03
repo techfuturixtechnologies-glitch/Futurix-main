@@ -144,9 +144,11 @@ const Footer = () => {
                             <div className="contact-item">
                                 <span className="contact-label">Address:</span>
                                 <address>
-                                    1103/1104, One Platinum, Sector 15,<br />
-                                    Above Max Showroom,<br />
-                                    Belapur – 400614
+                                    FUTURIX TECHNOLOGIES<br />
+                                    Office No. 1103/1104, One Platinum
+                                    Plot No. 8, Sector 15
+                                    CBD Belapur, Navi Mumbai – 400614<br />
+                                    Maharashtra, India
                                 </address>
                             </div>
                         </div>
