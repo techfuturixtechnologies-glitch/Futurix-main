@@ -113,7 +113,7 @@ const ContactForm = () => {
                     subject: formData.subject || "Thank you for contacting Futurix technologies",
                     service: formData.service ? serviceOptions.find(opt => opt.value === formData.service)?.label : "General Inquiry",
                     message: formData.message,
-                    from_email: "futurixtechnologies9@gmail.com",
+                    from_email: "sales@futurixtechnologies.in",
                     from_name: "Futurix Technologies",
                     date: new Date().toLocaleDateString(),
                     reply_to: formData.user_email,
@@ -186,7 +186,7 @@ const ContactForm = () => {
                             </div>
                             <div className="info-text">
                                 <h3>Email Us</h3>
-                                <p>futurixtechnologies9@gmail.com</p>
+                                <p>sales@futurixtechnologies.in</p>
                             </div>
                         </div>
 

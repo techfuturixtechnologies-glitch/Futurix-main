@@ -83,7 +83,7 @@ const Footer = () => {
             >
               <img
                 src='/images/logofuturix.png'
-                alt='Futurix Technologies Logo'
+                alt='Futurix Technologies'
                 className='logo'
                 style={{ height: '10%', width: '10%' }}
               />
@@ -205,8 +205,8 @@ const Footer = () => {
             <div className='contact-info '>
               <div className='contact-item'>
                 <span className='contact-label'>Email:</span>
-                <a href='mailto:futurixtechnologies9@gmail.com'>
-                  futurixtechnologies9@gmail.com
+                <a href='mailto:sales@futurixtechnologies.in'>
+                  sales@futurixtechnologies.in
                 </a>
               </div>
               <div className='contact-item'>

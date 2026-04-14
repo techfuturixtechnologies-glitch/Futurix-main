@@ -166,7 +166,7 @@ const Navbar = () => {
           >
             <img
               src='/images/logofuturix.png'
-              alt='Futurix Technologies Logo'
+              alt='Futurix Technologies'
               className='logo'
               style={{ height: '10%', width: '10' }}
             />

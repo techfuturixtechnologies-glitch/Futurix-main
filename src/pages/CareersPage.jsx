@@ -150,7 +150,7 @@ const CareersPage = () => {
                                 </div>
                                 <button
                                     className="apply-btn"
-                                    onClick={() => window.location.href = `mailto:futurixtechnologies9@gmail.com?subject=Application for ${job.title} Position`}
+                                    onClick={() => window.location.href = `mailto:sales@futurixtechnologies.in?subject=Application for ${job.title} Position`}
                                 >
                                     Apply Now
                                 </button>
@@ -185,9 +185,9 @@ const CareersPage = () => {
                             <h3>Submit Your Application</h3>
                             <p>Email your complete application to:</p>
                             <div className="email-contact ">
-                                <a href="mailto:futurixtechnologies9@gmail.com" className="email-link">
+                                <a href="mailto:sales@futurixtechnologies.in" className="email-link">
                                     <span className="email-icon">📧</span>
-                                    <span>futurixtechnologies9@gmail.com</span>
+                                    <span>sales@futurixtechnologies.in</span>
                                 </a>
                             </div>
                         </div>
@@ -210,7 +210,7 @@ const CareersPage = () => {
                     <h2>Have Questions?</h2>
                     <p>Reach out to our HR team for any queries about positions or the application process.</p>
                     <div className="cta-buttons-careers">
-                        <a href="mailto:futurixtechnologies9@gmail.com" className="cta-btn primary">
+                        <a href="mailto:sales@futurixtechnologies.in" className="cta-btn primary">
                             Email HR Team
                         </a>
                         <button

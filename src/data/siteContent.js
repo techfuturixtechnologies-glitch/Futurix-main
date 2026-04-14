@@ -4,7 +4,7 @@ export const siteContent = {
         name: "Futurix Technologies",
         tagline: "Your Trusted Technology Partner",
         description: "Futurix Technologies is a technology-focused organization delivering comprehensive and future-ready IT solutions for modern businesses.",
-        email: "futurixtechnologies9@gmail.com",
+        email: "sales@futurixtechnologies.in",
         phone1: "02246073366",
         phone2: "+91 9167824563",
         address: "1103/1104, One Platinum, Sector 15, Above Max Showroom, Belapur – 400614",
