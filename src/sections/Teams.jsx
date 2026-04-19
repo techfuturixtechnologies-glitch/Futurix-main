@@ -52,21 +52,6 @@ const Teams = () => {
         "Ensuring client satisfaction and building long-term partnerships"
       ],
       quote: "By understanding client challenges, we recommend the right-fit solutions that drive growth, efficiency, and measurable business impact."
-    },
-    {
-      name: "Sagar Kalpund",
-      role: "IT Manager",
-      image: "/images/team/SagarKalpund.jpeg",
-      alt: "Sagar Kalpund - IT Manager",
-      description: "Sagar Kalpund is an experienced IT Manager with a strong track record of delivering reliable, secure, and high-performance technology services to clients across diverse business environments.",
-      expertise: [
-        "Client-first approach to IT operations",
-        "Proactive issue resolution and consistent service excellence",
-        "Expertise in infrastructure management and system optimization",
-        "Security implementation and end-to-end service delivery",
-        "Operational precision and commitment to quality"
-      ],
-      quote: "Our focus is on delivering robust, secure, and scalable technology solutions that integrate seamlessly with business operations."
     }
   ];
 
@@ -77,13 +62,7 @@ const Teams = () => {
     <section id="teams" className="teams-section">
       <div className="container">
         {/* Section Header */}
-        {/* <div className="section-header">
-          <h2>Meet Our Founders & Team</h2>
-          <p className="section-subtitle">
-            At Futurix Technologies, our success is driven by experienced leadership and a dedicated team
-            committed to delivering secure, scalable, and future-ready technology solutions.
-          </p>
-        </div> */}
+        
 
         <div className="founders-section">
           {/* Founders Section */}
